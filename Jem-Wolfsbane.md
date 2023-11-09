@@ -1,6 +1,3 @@
-
-***
-
 ***
 #chatacters #wolfcat #female #monster #feline #canine #shadowcat #kitsune #humanoid 
 
@@ -35,3 +32,10 @@ height: 4’6” or 1.3716 m
 weight: 150 lbs.
 
 ***
+Magic
+=====
+Natural (external) Magic Level: 15
+
+Internal (Storage) Magic Level: 64
+
+Primary magic specialty(s): glow (sometimes referred as twilight magic), fire, earth(ground)
