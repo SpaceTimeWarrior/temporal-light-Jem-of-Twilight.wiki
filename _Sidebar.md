@@ -8,7 +8,7 @@
      5. [[Ember Burnfeather]]
      6. [[Flare Lightbringer]]
      7. [[Garnet Wolfsbane]]
-     8. [[Jem Wolfsbane]]
+     8. [[Jem Wolfsbane]], [[Jem Lightbringer]]
      9. [[Pearlite Wolfsbane]]
   2. [[races]]
      1. [[Demon non hell]]
