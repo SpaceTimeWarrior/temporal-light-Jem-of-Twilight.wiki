@@ -5,7 +5,7 @@ Real name: Enber Burnfeather
 
 Age: 399
 
-children: name not yet chosen.
+children: in egg; name not yet chosen.
 
 allies: [[Cedric Burnfeather]],[[Jem Wolfsbane]]
 
