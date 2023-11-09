@@ -6,6 +6,8 @@ welcome to the characters page.
 
 [[Dark Lightsbane]]
 
+[[Garnet Wolfsbane]]
+
 [[Jem Wolfsbane]]
 
 [[Pearlite Wolfsbane]]
