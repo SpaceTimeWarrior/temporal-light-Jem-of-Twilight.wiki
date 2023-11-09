@@ -1,0 +1,18 @@
+#chatacters #wolfcat #female #monster #feline #canine #shadowcat #kitsune #humanoid 
+this is a page for jem pre-chapter 2
+Real name: Jem fracture wolfsbane
+age: 20
+parents: garnet wolfsbane, pearlite wolfsbane
+allies: Ember Burnfeather, Cay nigh,Dark Lightsbane
+
+physical description
+====
+race: Wolfcat
+sub-races: Kitsune wolf and humanoid shadow cat.
+Sex: Female
+skin color:  Caucasian white
+fur color:  Dark grey
+fur pattern: light grey heart under snout and on body starting on breasts.
+eye color: goldenrod yellow
+height: 4’6” or 1.3716 m
+weight: 150 lbs.
