@@ -4,6 +4,8 @@ welcome to the characters page.
 
 [[Cay Nigh]]
 
+[[Cedric Burnfeather]]
+
 [[Dark Lightsbane]]
 
 [[Ember Burnfeather]]
