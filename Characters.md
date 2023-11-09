@@ -6,6 +6,8 @@ welcome to the characters page.
 
 [[Dark Lightsbane]]
 
+[[Ember Burnfeather]]
+
 [[Garnet Wolfsbane]]
 
 [[Jem Wolfsbane]]
