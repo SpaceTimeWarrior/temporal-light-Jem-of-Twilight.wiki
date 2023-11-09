@@ -32,6 +32,8 @@ welcome to the characters page.
 
 [[Rain Lightbringer]]
 
+[[Rose Sagefairy]]
+
 [[Sire the resigned]]
 
 [[Thunder Lightbringer]]
