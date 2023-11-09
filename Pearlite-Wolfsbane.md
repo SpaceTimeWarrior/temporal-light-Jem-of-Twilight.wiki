@@ -10,7 +10,7 @@ allies: [Jem Wolfsbane](https://github.com/SpaceTimeWarrior/temporal-light-Jem-o
 
 physical description
 ====
-race: kitsune
+race: [kitsune](https://github.com/SpaceTimeWarrior/temporal-light-Jem-of-Twilight/wiki/Kitsune)
 
 Sex: Female
 
