@@ -1,5 +1,7 @@
 #chatacters #wolfcat #female #monster #humanoid #feline #canine #shadowcat #kitsune
 ***
+characters from chapter 2+ is in () 
+
 Real name: Brier glacier wolfsbane
 
 Age: 19
@@ -8,7 +10,7 @@ parents: [[garnet wolfsbane]], [[pearlite wolfsbane]]
 
 allies: [[Cedric Burnfeather]]
 
-adversaries: [[Flare Lightbringer]]
+adversaries: ([[Flare Lightbringer]])
 
 neutral but important: [[Jem Wolfsbane]]
 
