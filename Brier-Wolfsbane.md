@@ -1,0 +1,38 @@
+#chatacters #wolfcat #female #monster #humanoid #feline #canine #shadowcat #kitsune
+***
+Real name: Brier glacier wolfsbane
+
+Age: 19
+
+parents: [[garnet wolfsbane]], [[pearlite wolfsbane]]
+
+allies: [[Cedric Burnfeather]]
+
+adversaries: [[Flare Lightbringer]]
+
+neutral but important: [[Jem Lightbringer]]
+
+
+physical description
+====
+race: [[Wolfcat]]
+
+Sex: Female.
+
+skin color:  Caucasian white
+
+fur color:  dark grey
+
+fur pattern: white stripe along her right ear
+
+eye color: goldenrod yellow
+
+height: 4’6” or 1.3716 m
+
+weight: 150 lbs.
+
+Magic
+=====
+Natural (external) Magic Level: 9
+Internal (Storage) Magic Level: 90
+Primary magic specialty(s): mental, plant
