@@ -6,7 +6,7 @@ Real name: Pearlite flower foxend Wolfsbane
 
 Age: 45 (48)
 
-children: [Jem Wolfsbane](https://github.com/SpaceTimeWarrior/temporal-light-Jem-of-Twilight/wiki/Jem-Wolfsbane) (lightbringer), Brier wolfsbane
+children: [Jem Wolfsbane](https://github.com/SpaceTimeWarrior/temporal-light-Jem-of-Twilight/wiki/Jem-Wolfsbane) (lightbringer), [Brier wolfsbane](https://github.com/SpaceTimeWarrior/temporal-light-Jem-of-Twilight/wiki/Jem-Wolfsbane)
 
 allies: [Jem Wolfsbane](https://github.com/SpaceTimeWarrior/temporal-light-Jem-of-Twilight/wiki/Jem-Wolfsbane)  (lightbringer),Cay nigh, (Light Lightbringer), Ember Burnfeather, (Flare Lightbringer)
 
