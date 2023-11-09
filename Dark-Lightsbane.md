@@ -1,0 +1,34 @@
+#chatacters #demon-non_hell #male #monster #humanoid
+***
+any character from chapter 2+ will be in ()
+Real name: Unknown but [[Jem wolfsbane]] knows it.
+Age: 8000
+allies: ([[Flare Lightbringer]],[[Light Lightbringer]]),[[Jem Wolfsbane]],([[Bright Signet]]),[[Cay nigh]]
+
+this demon's agreement is to protect the eldest foxend and their decedents until their death. and is to tell their true name to whomever is the head of the family.
+
+If he intentionally kills or severely injures a member in the agreement his life is forfeit and automatically goes to hell if he dies protecting, he is given an option to continue the agreement or go to heaven.
+
+physical description
+====
+race: [[Demon-non hell]]
+
+Sex: Male
+
+skin/scale color:  pitch black
+
+hair/fur color:  golden yellow
+
+eye color: blood red
+
+height:  6'
+
+weight: 250 lbs.
+
+Magic
+=====
+Natural (external) Magic Level: 10
+
+Internal (Storage) Magic Level: 50
+
+Primary magic specialty(s): blood, he also specializes in potions.
