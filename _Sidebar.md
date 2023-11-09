@@ -14,6 +14,7 @@
      1. [[Demon non hell]]
      2. [[Homo Magica]]
      3. [[Kitsune]]
-     4. [[Wolfcat]]
+     4. [[Phoenix]]
+     5. [[Wolfcat]]
   3. [[worlds]]
      1. [[Eather]]
