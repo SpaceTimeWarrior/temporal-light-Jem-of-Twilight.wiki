@@ -3,6 +3,8 @@
 
 this is a page for jem pre-chapter 2
 
+general information
+====
 Real name: Jem fracture wolfsbane
 
 age: 20
@@ -15,7 +17,7 @@ physical description
 ====
 race: Wolfcat
 
-sub-races: Kitsune wolf and humanoid shadow cat.
+sub-races:[kitsune](https://github.com/SpaceTimeWarrior/temporal-light-Jem-of-Twilight/wiki/Kitsune) wolf and humanoid shadow cat.
 
 Sex: Female
 
