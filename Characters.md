@@ -1,6 +1,10 @@
 welcome to the characters page.
 
+[[Beri Sagefairy]]
+
 [[Brier Wolfsbane]]
+
+[[Bright Signet]]
 
 [[Cay Nigh]]
 
@@ -10,11 +14,27 @@ welcome to the characters page.
 
 [[Ember Burnfeather]]
 
+[[Flare Lightbringer]]
+
+[[Forge Doublefire]]
+
 [[Garnet Wolfsbane]]
 
 [[Jem Wolfsbane]]
 
+[[Jem Lightbringer]]
+
+[[Light Lightbringer]]
+
 [[Pearlite Wolfsbane]]
+
+[[Pyre Deathripper]]
+
+[[Rain Lightbringer]]
+
+[[Sire the resigned]]
+
+[[Thunder Lightbringer]]
 
 
 go back to [[Home]]
