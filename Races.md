@@ -2,6 +2,8 @@ welcome to the races page. this talks about the **average** case for a specific 
 
 [[Demon non-Hell]]
 
+[[Homo Magica]]
+
 [[kitsune]]
 
 [[phoenix]]
