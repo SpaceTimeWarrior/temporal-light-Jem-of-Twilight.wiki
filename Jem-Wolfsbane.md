@@ -13,6 +13,8 @@ parents: garnet wolfsbane, [pearlite wolfsbane](https://github.com/SpaceTimeWarr
 
 allies: Ember Burnfeather, Cay nigh,Dark Lightsbane
 
+sibling: [Brier Wolfsbane](https://github.com/SpaceTimeWarrior/temporal-light-Jem-of-Twilight/wiki/Brier-Wolfsbane)
+
 physical description
 ====
 race: [Wolfcat](https://github.com/SpaceTimeWarrior/temporal-light-Jem-of-Twilight/wiki/Wolfcat)
