@@ -10,7 +10,7 @@ allies: [[Cedric Burnfeather]]
 
 adversaries: [[Flare Lightbringer]]
 
-neutral but important: [[Jem Lightbringer]]
+neutral but important: [[Jem Wolfsbane]]
 
 
 physical description
