@@ -1,5 +1,5 @@
 #races #canine #homo-magica #humanoid #monster #animal_like #kitsune 
-
+***
 Basic Information
 =====
 Average height: 4-6 ft., 1.2192- 1.8288 m
