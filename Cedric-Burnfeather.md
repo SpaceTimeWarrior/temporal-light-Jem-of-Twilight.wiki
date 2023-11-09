@@ -6,7 +6,7 @@ Age: 491
 
 children: egg; name not yet chosen.
 
-allies: [[Brier Catnip]]
+allies: [[Brier Wolfsbane]]
 
 adversaries: [[Flare Lightbringer]],[[thunder Lightbringer]]
 
