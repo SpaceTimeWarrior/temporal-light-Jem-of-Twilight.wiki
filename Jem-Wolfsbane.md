@@ -15,7 +15,7 @@ allies: Ember Burnfeather, Cay nigh,Dark Lightsbane
 
 physical description
 ====
-race: Wolfcat
+race: [Wolfcat](https://github.com/SpaceTimeWarrior/temporal-light-Jem-of-Twilight/wiki/Wolfcat)
 
 sub-races:[kitsune](https://github.com/SpaceTimeWarrior/temporal-light-Jem-of-Twilight/wiki/Kitsune) wolf and humanoid shadow cat.
 
