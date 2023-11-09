@@ -1,6 +1,6 @@
 #chatacters #kitsune #female #monster #humanoid #canine
 ***
-Real name: Cay nigh
+Real name: Cay Nigh
 
 Age: 48
 
