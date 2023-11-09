@@ -31,8 +31,11 @@ weight: 160 lbs.
 Magic
 =====
 Natural (external) Magic Level: 12.
+
 Internal (Storage) Magic Level: 64.
+
 Primary magic specialty(s): plant, mental
+
 secondary magic specialty(s): Earth{ground}
 
 Bio
