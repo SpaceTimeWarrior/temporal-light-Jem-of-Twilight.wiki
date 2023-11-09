@@ -9,7 +9,7 @@ Real name: Jem fracture wolfsbane
 
 age: 20
 
-parents: garnet wolfsbane, pearlite wolfsbane
+parents: garnet wolfsbane, [pearlite wolfsbane](https://github.com/SpaceTimeWarrior/temporal-light-Jem-of-Twilight/wiki/Pearlite-Wolfsbane)
 
 allies: Ember Burnfeather, Cay nigh,Dark Lightsbane
 
