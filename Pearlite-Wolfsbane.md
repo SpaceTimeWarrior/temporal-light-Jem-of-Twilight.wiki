@@ -1,18 +1,18 @@
 #chatacters #female #kitsune #canine #vulpine
 ***
-this data has elements from outside chapter 2 anything from post chapter 2 is in().
+this data has elements from outside chapter 2 any character from post chapter 2 is in ().
 
 Real name: Pearlite flower foxend Wolfsbane
 
 Age: 45 (48)
 
-children: [Jem Wolfsbane](https://github.com/SpaceTimeWarrior/temporal-light-Jem-of-Twilight/wiki/Jem-Wolfsbane) (lightbringer), [Brier wolfsbane](https://github.com/SpaceTimeWarrior/temporal-light-Jem-of-Twilight/wiki/Jem-Wolfsbane)
+children: [[Jem Wolfsbane]] (lightbringer), [[Brier wolfsbane]]
 
-allies: [Jem Wolfsbane](https://github.com/SpaceTimeWarrior/temporal-light-Jem-of-Twilight/wiki/Jem-Wolfsbane)  (lightbringer),Cay nigh, (Light Lightbringer), Ember Burnfeather, (Flare Lightbringer)
+allies: [[Jem Wolfsbane]]  (lightbringer),[[Cay nigh]], ([[Light Lightbringer]]), [[Ember Burnfeather]], ([[Flare Lightbringer]])
 
 physical description
 ====
-race: [kitsune](https://github.com/SpaceTimeWarrior/temporal-light-Jem-of-Twilight/wiki/Kitsune)
+race: [[kitsune]]
 
 Sex: Female
 
