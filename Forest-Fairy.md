@@ -28,7 +28,7 @@ Foot type: Bipedal. human like
 
 hand type: human like:4 fingers and a thumb
 
-they do have wings and varies depending on the forest creature.
+they do have wings and varies depending on the forest creature. (if the creature does not normally have wings the wings are made of plant matter)
 
 they may have a tail or have different ears.
 
