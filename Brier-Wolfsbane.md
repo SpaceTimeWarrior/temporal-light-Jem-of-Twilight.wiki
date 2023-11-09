@@ -36,5 +36,7 @@ weight: 150 lbs.
 Magic
 =====
 Natural (external) Magic Level: 9
+
 Internal (Storage) Magic Level: 90
+
 Primary magic specialty(s): mental, plant
