@@ -10,9 +10,13 @@ welcome to the races page. this talks about the **average** case for a specific 
 
 [[Human]]
 
-[[kitsune]]
+[[Kitsune]]
 
-[[phoenix]]
+[[Phoenix]]
+
+[[Shadowcat]]
+
+[[Vampire]]
 
 [[Wolfcat]]
 
