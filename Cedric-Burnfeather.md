@@ -1,0 +1,33 @@
+#chatacters #phoenix #male #monster #humanoid #avian 
+***
+Real name: Cedric Burnfeather
+
+Age: 491
+
+children: egg; name not yet chosen.
+
+allies: [[Brier Catnip]]
+
+adversaries: [[Flare Lightbringer]],[[thunder Lightbringer]]
+
+physical description
+====
+race: [[phoenix]]
+
+Sex: Male
+
+skin/scale color:  Caucasian white
+
+feather color:  red
+
+feather pattern:  circles starting on back of the head and one orange line going down the wing. as well as a circle going around the torso. any that don't specify a color it uses randomly this set yellow, orange, pink, cyan, hot pink.
+
+eye color: silver
+
+height: 5'
+
+weight: 180 lbs.
+
+bio
+=====
+solar council member and a long rival of flare lightbringer. He always wanted power and to be in complete control of a world so much that he harmed multiple people, even his own daughter to try to get power. He is constantly keeping tabs on every world leader. He has been a thorn in flare’s side constantly trying to take Earth and Luna from him. This effort started by his first murder in which he blamed flare for his crime (even though everyone there knows flare did not do it but was powerless to stop him). This was in the attempt to weaken earth’s defenses and hopefully make it easy to kill the current leader. sadly, for him flare had put contingencies for this by strengthening the military.
