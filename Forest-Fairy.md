@@ -3,15 +3,19 @@
 Basic Information
 =====
 Average height: 1'11" - 5'
+
 Average weight: 20-220 Lbs.
+
 Heritage: [[Homo-magica]] that had a plantify curse placed on one forest creature
 
 Sensory information of note
 =====
 mostly the same as human most vary on what the forest creature.
+
 Colors and Patterns
 =====
 (first is most dominant last most recessive)
+
 hair/fur/feather color: forest creature's colors then human colors
 
 eye color: green
