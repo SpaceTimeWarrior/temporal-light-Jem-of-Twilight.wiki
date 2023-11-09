@@ -9,7 +9,7 @@ Real name: Jem fracture wolfsbane
 
 age: 20
 
-parents: [[garnet wolfsbane]], [[pearlite wolfsbane]]
+parents: [[Garnet Wolfsbane]], [[Pearlite Wolfsbane]]
 
 allies: [[Ember Burnfeather]], [[Cay nigh]],[[Dark Lightsbane]]
 
