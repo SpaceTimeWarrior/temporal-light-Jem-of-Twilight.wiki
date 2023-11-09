@@ -9,6 +9,8 @@ Age: 32
 
 parents: [[Thunder Lightbringer]], [[Rain Lightbringer]]
 
+children:([[Light Lightbringer]])
+
 allies: ([[Jem Wolfsbane]]), [[Sire the resigned]], [[Bright Signet]], ([[Dark Lightsbane]]) [[Forge doublefire]], [[Beri Sagefairy]], ( [[Pyre Deathripper]])
 
 physical description
