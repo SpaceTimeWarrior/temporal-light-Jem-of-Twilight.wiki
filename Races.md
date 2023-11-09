@@ -1,10 +1,12 @@
-welcome to the races page.
+welcome to the races page. this talks about the **average** case for a specific race.
 
-[Demon non-Hell](https://github.com/SpaceTimeWarrior/temporal-light-Jem-of-Twilight/wiki/Demon-non-hell)
+[[Demon non-Hell]]
 
-[kitsune](https://github.com/SpaceTimeWarrior/temporal-light-Jem-of-Twilight/wiki/Kitsune)
+[[kitsune]]
 
-[Wolfcat](https://github.com/SpaceTimeWarrior/temporal-light-Jem-of-Twilight/wiki/Wolfcat)
+[[phoenix]]
+
+[[Wolfcat]]
 
 
 go to [[Home]]
