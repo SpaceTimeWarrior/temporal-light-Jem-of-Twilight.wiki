@@ -9,17 +9,17 @@ Real name: Jem fracture wolfsbane
 
 age: 20
 
-parents: garnet wolfsbane, [pearlite wolfsbane](https://github.com/SpaceTimeWarrior/temporal-light-Jem-of-Twilight/wiki/Pearlite-Wolfsbane)
+parents: garnet wolfsbane, [[pearlite wolfsbane]]
 
-allies: Ember Burnfeather, Cay nigh,Dark Lightsbane
+allies: Ember Burnfeather, Cay nigh,[[Dark Lightsbane]]
 
-sibling: [Brier Wolfsbane](https://github.com/SpaceTimeWarrior/temporal-light-Jem-of-Twilight/wiki/Brier-Wolfsbane)
+sibling: [[Brier Wolfsbane]]
 
 physical description
 ====
-race: [Wolfcat](https://github.com/SpaceTimeWarrior/temporal-light-Jem-of-Twilight/wiki/Wolfcat)
+race: [[Wolfcat]]
 
-sub-races:[kitsune](https://github.com/SpaceTimeWarrior/temporal-light-Jem-of-Twilight/wiki/Kitsune) wolf and humanoid shadow cat.
+sub-races:[[kitsune]].
 
 Sex: Female
 
