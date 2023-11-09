@@ -1,0 +1,38 @@
+#chatacters #phoenix #female #monster #humanoid #avian 
+***
+
+Real name: Enber Burnfeather
+
+Age: 399
+
+children: name not yet chosen.
+
+allies: [[Cedric Burnfeather]],[[Jem Wolfsbane]]
+
+physical description
+====
+race: [[phoenix]]
+
+Sex: Female.
+
+skin/scale color:  Caucasian white
+
+feather color:  red
+
+eye color: silver
+
+height: 3'
+
+weight: 90 lbs.
+
+Magic
+=====
+Natural (external) Magic Level: 14
+
+Internal (Storage) Magic Level: 45
+
+Primary magic specialty(s): fire, ice(secretly)
+
+Bio
+=====
+she has been [[Jem Wolfsbane]]'s friend since Jem was a child. and she was the librarian at the school Jem attended. she has acted more like a mother to Jem more than Jem's mother [[Pearlite Wolfsbane]]. 
