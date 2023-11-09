@@ -6,21 +6,30 @@ Real name:
 Age: 
 children: [Jem Wolfsbane](https://github.com/SpaceTimeWarrior/temporal-light-Jem-of-Twilight/wiki/Jem-Wolfsbane) (lightbringer), Brier wolfsbane
 
-allies: [Jem Wolfsbane](https://github.com/SpaceTimeWarrior/temporal-light-Jem-of-Twilight/wiki/Jem-Wolfsbane)  (lightbringer),Cay nigh,Light Lightbringer,Ember Burnfeather
+allies: [Jem Wolfsbane](https://github.com/SpaceTimeWarrior/temporal-light-Jem-of-Twilight/wiki/Jem-Wolfsbane)  (lightbringer),Cay nigh, Light Lightbringer, Ember Burnfeather
 
+physical description
+====
 race: kitsune
+
 Sex: Female
+
 skin/scale color:  Caucasian white
+
 hair/fur color:  brown
+
 hair/fur pattern: white stripe along her right ear
+
 eye color: Goldenrod yellow
-height: 4'10
+
+height: 4'10"
+
 weight: 160 lbs.
 
 Magic
 =====
-Natural (external) Magic Level: 12 rounded down.
-Internal (Storage) Magic Level: 64 rounded down.
+Natural (external) Magic Level: 12.
+Internal (Storage) Magic Level: 64.
 Primary magic specialty(s): plant, mental
 secondary magic specialty(s): Earth(ground)
 
