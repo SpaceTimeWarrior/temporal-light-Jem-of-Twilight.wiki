@@ -8,7 +8,7 @@ Age: 45 (48)
 
 children: [[Jem Wolfsbane]] (lightbringer), [[Brier wolfsbane]]
 
-allies: [[Jem Wolfsbane]]  (lightbringer),[[Cay nigh]], ([[Light Lightbringer]]), [[Ember Burnfeather]], ([[Flare Lightbringer]])
+allies: [[Jem Wolfsbane]]  (lightbringer),[[Cay nigh]], ([[Light Lightbringer]]), [[Ember Burnfeather]], ([[Flare Lightbringer]]),[[Garnet Wolfsbane]]
 
 physical description
 ====
