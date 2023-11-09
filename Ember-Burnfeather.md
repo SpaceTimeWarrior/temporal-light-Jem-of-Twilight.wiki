@@ -7,7 +7,7 @@ Age: 399
 
 children: in egg; name not yet chosen.
 
-allies: [[Cedric Burnfeather]],[[Jem Wolfsbane]]
+allies: [[Cedric Burnfeather]],[[Jem Wolfsbane]],[[Pyre Deathripper]]
 
 physical description
 ====
