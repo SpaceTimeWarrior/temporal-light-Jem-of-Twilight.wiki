@@ -1,7 +1,7 @@
 ***
 #chatacters #wolfcat #female #monster #feline #canine #shadowcat #kitsune #humanoid 
 
-this is a page for jem pre-chapter 2
+this is a page for jem pre-chapter 2 [[Jem Lightbringer]] for chapter 2+
 
 general information
 ====
