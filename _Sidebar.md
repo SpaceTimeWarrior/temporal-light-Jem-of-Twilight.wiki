@@ -1,4 +1,4 @@
-[[Home]]
+[[Home]]\n
   [[characters]]
   [[races]]
   [[worlds]]
