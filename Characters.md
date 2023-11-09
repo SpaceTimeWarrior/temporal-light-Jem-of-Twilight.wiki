@@ -2,7 +2,7 @@ welcome to the characters page.
 
 [[Brier Wolfsbane]]
 
-[[Cay Neigh]]
+[[Cay Nigh]]
 
 [[Dark Lightsbane]]
 
