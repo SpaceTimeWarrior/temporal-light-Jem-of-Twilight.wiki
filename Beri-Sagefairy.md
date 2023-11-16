@@ -1,4 +1,4 @@
-#chatacters #fairy #female #monster #forest_fairy #humanoid 
+#chatacters #fairy #male #monster #forest_fairy #humanoid 
 ***
 General information
 ====
