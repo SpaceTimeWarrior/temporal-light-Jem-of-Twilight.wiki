@@ -4,7 +4,7 @@ General information
 =====
 Real name: Unknown
 
-Age: 812
+Age: 791
 
 character names in parenthesis are post chapter 2.
 
