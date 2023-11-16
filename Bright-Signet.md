@@ -1,5 +1,7 @@
 #chatacters #human #male
 ***
+General information
+=====
 Real name: Bright Signet
 
 Alias: sunlight soldier
@@ -12,15 +14,17 @@ names in parenthesis are from after chapter 1.
 
 allies: [[Flare Lightbringer]],([[jem lightbringer]],[[Cay nigh]],[[Light Lightbringer]]),[[Dark Lightsbane]].
 
+Physical description
+=====
 race: [[Human]]
 
 Sex: male
 
-skin/scale color:  formally Caucasian white
+skin color:  Caucasian white
 
-hair/fur color:  blond hair
+hair color:  blond hair
 
-eye color: formally brown
+eye color: brown
 
 height: 5'2" 
 
