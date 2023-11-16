@@ -1,0 +1,37 @@
+#chatacters #human #male
+***
+Real name: Bright Signet
+
+Alias: sunlight soldier
+
+Age: 15
+
+children: none but occasionally helps [[Flare Lightbringer]] and [[jem lightbringer]] raise [[Light Lightbringer]] from chapter 2+ 
+
+names in parenthesis are from after chapter 1.
+
+allies: [[Flare Lightbringer]],([[jem lightbringer]],[[Cay nigh]],[[Light Lightbringer]]),[[Dark Lightsbane]].
+
+race: [[Human]]
+
+Sex: male
+
+skin/scale color:  formally Caucasian white
+
+hair/fur color:  blond hair
+
+eye color: formally brown
+
+height: 5'2" 
+
+weight: 350 lbs.
+
+Magic
+=====
+Natural (external) Magic Level: 0
+
+Internal (Storage) Magic Level: 500
+
+Bio
+=====
+Flare's personal right-hand man and seems like he is trying to find someone that is perfect for flare. He can be a bit rough and extreme but usually it is for flare's benefit but generally it could backfire. He also maintains the base on luna when flare is out. The primary reason for why he is helping is due to a life debt to [[Thunder Lightbringer]] to make sure his son stays alive long enough to take the throne as this cannot be taken by the solar council due to that would cause governmental disruption which is against the rules of the council. (even banishing flare was a stretch)
