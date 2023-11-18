@@ -1,6 +1,7 @@
 #chatacters #human #homo-magica #male 
 ***
 character names in () means that it is after chapter 2.
+
 Real name: Cumulo Lightbringer
 
 aliases: the black death prince, the lunar blade, Flare Lightbringer
