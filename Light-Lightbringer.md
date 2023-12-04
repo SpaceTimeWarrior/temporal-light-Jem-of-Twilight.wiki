@@ -10,7 +10,7 @@ this character is not born until after chapter 2.
 
 parents: [[Flare Lightbringer]],[[Jem Lightbringer]]
 
-allies: [[Pyre Deathripper]],[[Bright Signet]],[[Dark Lightsbane]][[Nuke Doublefire]]
+allies: [[Pyre Deathripper]],[[Bright Signet]],[[Dark Lightsbane]]
 
 physical description
 ====
@@ -25,10 +25,12 @@ fur color:  Dark grey.
 fur pattern: light grey heart under snout and on body starting on breasts. 
 
 eye color: Golden Orange
+height: 3'
+weight: 90 lbs.
 
-height: 4’9” or 1.4478 m.
+projected height: 4’9” or 1.4478 m.
 
-weight: 175 lbs.
+projected weight: 175 lbs.
 
 Magic
 =====
