@@ -4,4 +4,6 @@ welcome to the worlds page.
 
 [[Luna]]
 
+[[Earth]]
+
 go to [[Home]]
