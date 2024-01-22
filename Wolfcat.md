@@ -62,6 +62,8 @@ Transformation triggers: light or lack of it
 
 The transformation is painless and near instant.
 
+(This is not used in the GB versions due to hardware and story limitations)
+
 Neutral lighting: Daytime form.
 
 Exceptions that prevent transformation: there is a ½ to an hour cooldown, entering into spiritual areas in which case the daytime form is transformed into regardless of the cooldown, low magic power, heavy magic power reduction caused by recent amputation, or curses.
