@@ -68,8 +68,10 @@ Exceptions that prevent transformation: there is a ½ to an hour cooldown, enter
 
 Clothing Types
 =====
+
 Usual human attire for the sex with a hole placed for the tail if necessary.
 Clothing may be optional, see society and culture for more details.
+
 **Exclusive Gender specific clothing**
 -----
 Males have a shroud that wraps around the tail. This can be made of either cloth or leather. This is due to in early life males and females are indistinguishable until puberty. After it becomes optional but is also used for protection in certain actions and activities.
