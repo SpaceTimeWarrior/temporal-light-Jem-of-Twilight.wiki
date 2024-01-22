@@ -10,8 +10,10 @@ Heritage: Hell borne
 
 Sensory information of note
 =====
+
 if different from human place here
-all depends on the demon normally it is normal human sensory.
+
+all depends on the demon; normally it is normal human sensory.
 Colors and Patterns
 =====
 hair/fur/feather color: any color
