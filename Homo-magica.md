@@ -3,7 +3,9 @@
 Basic Information
 =====
 Average height: 4'5"-6'2"
+
 Average weight: 100-250 Lbs.
+
 Heritage: Human
 
 Sensory information of note
