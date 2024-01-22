@@ -3,18 +3,26 @@
 Basic Information
 =====
 Average height: 4'5"-6'2"
+
 Average weight: 100-250 Lbs.
 
 Sensory information of note
 =====
 if different from human place here
 Vision organ: eyes
+
 vision type: normal. trichromacy
+
 hearing organ: ears
+
 hearing sensitivity: normal
+
 smell organ: nose
+
 smell sensitivity: normal
+
 taste organ: mouth with teeth
+
 taste sensitivity: normal
 
 Colors and Patterns
@@ -69,4 +77,4 @@ History
 
 2020 AD
 ------
- the Hyperion beam destroys Earth's atmosphere killing most of humanity's skin tones which is why there is only one option.
+ the Hyperion beam destroys [[Earth]]'s atmosphere killing most of humanity's skin tones which is why there is only one option.
