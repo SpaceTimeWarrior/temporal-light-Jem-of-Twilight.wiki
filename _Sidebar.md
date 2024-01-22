@@ -19,6 +19,8 @@
      16. [[Rose Sagefairy]]
      17. [[Sire the resigned]]
      18. [[Thunder Lightbringer]]
+     19. [[Sune Foxend]]
+     20. [[Blair Foxend]]
   2. [[races]]
      1. [[Demon non hell]]
      2. [[Fire Elemental]]
