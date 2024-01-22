@@ -90,12 +90,14 @@ same as a normal fox but with coloration and tails
 
 Transformation Rules
 -----
+(This is not used in the GB versions due to hardware and story limitations)
 Transformation triggers: at will
 
 The transformation is painless and near instant.
 
+
 Exceptions that prevent transformation: there is a ½ to an hour cooldown, entering into spiritual areas in which case the daytime form is transformed into regardless of the cooldown, low magic power, heavy magic power reduction caused by recent amputation, or curses.
-(This is not visible in the GB versions due to hardware limitations)
+
 
 Clothing Types
 =====
