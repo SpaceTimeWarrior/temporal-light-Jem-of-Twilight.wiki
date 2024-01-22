@@ -2,8 +2,11 @@
 ***
 Basic Information
 =====
+
 Average height: females: 3'-4' males 3'6"-5'2"
+
 Average weight: 100-150 Lbs.
+
 Heritage: [[Homo-magica]] and avian, and [[Fire elemental]]
 
 Sensory information of note
