@@ -2,54 +2,85 @@
 ***
 Basic Information
 =====
+
 Average height: 4-6 ft., 1.2192- 1.8288 m
+
 Average weight: 100-200lbs.
+
 Average lifespan: 500 Years
+
 Heritage: [[Homo-magica]] with canine specifically fox ancestry
 
 Sensory information of note
 =====
 if different from human place here
+
 Vision organ: eyes
+
 vision type: Deuteranopia
+
 hearing organ: ears
+
 hearing sensitivity: Dog like
+
 smell organ: nose
+
 smell sensitivity: dog like
+
 taste organ: snouted mouth with teeth
+
 taste sensitivity: normal
+
 sensitive touch areas: their tail is very sensitive (some would rather die than damage it)
 
 Colors and Patterns
 =====
 (first is most dominant last most recessive)
+
 Common fur colors: orange, brown, (almost black) dark grey.
+
 Uncommon fur colors: White, blonde, blood red, purple, green.
 Brown, dark grey, red and purple are dark fur, the rest are light fur.
+
 (Dark fur) pattern colors: none, light grey, white
+
 (Light fur) pattern colors: none, cherry red, purple, brown
+
 Common eye color: gold, blue, orange, yellow, green, red.
+
 Rare eye color: dichromatic, black, white, brown.
 
 Physical Description
 =====
 Body forms: 2, one humanoid and one true form
+
 Body shape: Humanoid
 
 humanoid Form
 ----
 Foot type: Bipedal. human like with canine paw padding underneath.
+
 hand type: human like: but with 3 fingers and a thumb with canine paw padding underneath
+
 Retractable claws on both hands and feet.
+
 Tail length: about 1/3 body height
+
 Tail strength: same or stronger than their arms.
+
 number of tails is equal to floor(level/3) +1        level=natural magic level
 (theoretically an infinite number can exist, but the magic level needed is very unlikely, normally topping out at 6)
+
 Average female (physical) strength: similar to a human male.
+
 Torso and abdomen: same as human but have long fur and a section for the tail to attach to
+
 Sexual dimorphism: same as a human.
+
 Base head size: similar to human relative to body size)
+
 Ear type: fox ears
+
 Mouth/nose: snout similar to a dog,
 Has a section of long fur in the same area where hair normally is on a human and their color may be brighter or darker than the base fur color.
 
@@ -64,7 +95,7 @@ Transformation triggers: at will
 The transformation is painless and near instant.
 
 Exceptions that prevent transformation: there is a ½ to an hour cooldown, entering into spiritual areas in which case the daytime form is transformed into regardless of the cooldown, low magic power, heavy magic power reduction caused by recent amputation, or curses.
-
+(This is not visible in the GB versions due to hardware limitations)
 
 Clothing Types
 =====
