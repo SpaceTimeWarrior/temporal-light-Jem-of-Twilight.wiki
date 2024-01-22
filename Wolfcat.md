@@ -22,6 +22,7 @@ sensitive touch areas: their tail is very sensitive (some would rather die than 
 
 Colors and Patterns
 =====
+
 (first is most dominant last most recessive)
 Common fur colors: brown, (almost black) dark grey.
 Uncommon fur colors: White, blonde, blood red, purple, green.
@@ -30,6 +31,7 @@ Brown, dark grey, red and purple are dark fur, the rest are light fur.
 (Light fur) pattern colors: none, cherry red, purple, brown
 Common eye color: blue, orange, yellow, green, red.
 Rare eye color: dichromatic, black, white, brown.
+
 Physical Description
 =====
 Body forms: 2, one daytime and one nighttime form
