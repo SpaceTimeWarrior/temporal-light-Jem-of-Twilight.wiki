@@ -38,5 +38,9 @@ welcome to the characters page.
 
 [[Thunder Lightbringer]]
 
+[[Sune Foxend]]
+
+[[Blair Foxend]]
+
 
 go back to [[Home]]
