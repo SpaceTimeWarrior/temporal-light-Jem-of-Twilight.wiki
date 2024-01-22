@@ -1,5 +1,5 @@
 the names it is known by: terraformed Luna, Earth's moon, the moon (for those who was around before mass teraformation took place)
-location type: moon of [[Earth 64]]
+location type: moon of [[Earth]]
 location gravity: 1.625 m/s²
 characters living: [[Flare Lightbringer]],[[Forge doublefire]],[[Beri Sagefairy]],[[Rose Sagefairy]]
 
