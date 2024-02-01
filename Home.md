@@ -10,4 +10,4 @@ Note this wiki is a work in progress I will be updating this multiple times over
 
 [Try the game demo](https://gamejolt.com/games/Temporal-Light-Jem-of-Twilight/847940)
 
-[game jam version](https://timespacewarrior.itch.io/temporal-light-jem-of-twilight)
+[game jam version(moved to download)](https://timespacewarrior.itch.io/temporal-light-jem-of-twilight)
