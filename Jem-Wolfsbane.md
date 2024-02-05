@@ -23,6 +23,7 @@ likes: old starships, electronics, projectile magic (though she will not admit i
 
 dislikes: theft, mind control, (she is uneasy with AI, but it is for the first reason and it ofthen makes mistakes otherwise she thinks it is a good thing), her sister.
 
+![GB version](https://github.com/SpaceTimeWarrior/temporal-light-Jem-of-Twilight/blob/main/Wiki%20images/gb%20version/jem%20up.PNG)
 physical description
 ====
 race: [[Wolfcat]]
