@@ -6,6 +6,8 @@ Real name: Unknown but [[Jem wolfsbane]] knows it.
 
 Age: 7,979
 
+Birthday: November 13
+
 allies: ([[Flare Lightbringer]],[[Light Lightbringer]]),[[Jem Wolfsbane]],([[Bright Signet]]),[[Cay nigh]]
 
 this demon's agreement is to protect the eldest foxend and their decedents until their death. and is to tell their true name to whomever is the head of the family.
