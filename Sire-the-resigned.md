@@ -6,6 +6,8 @@ Real name: unknown
 
 Age: he says 27 but is unknown
 
+Birthday?: March 6th
+
 any name in parenthesis are chapter 2+
 
 allies: [[Flare Lightbringer]],([[Jem Lightbringer]]),[[Dark Lightsbane]],([[Pyre Deathripper]])
