@@ -6,6 +6,8 @@ Real name: Forge doublefire
 
 Age: 24
 
+Birthday: February 20th
+
 characters in parenthesis are from post chapter 2.
 
 allies: [[Flare Lightbringer]],([[Pyre Deathripper]],[[Dark Lightsbane]],[[jem lightbringer]]),[[Beri Sagefairy]]
