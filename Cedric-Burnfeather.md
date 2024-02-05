@@ -4,6 +4,8 @@ Real name: Cedric Burnfeather
 
 Age: 491
 
+Birthday: April 13
+
 children: egg; name not yet chosen.
 
 allies: [[Brier Wolfsbane]]
