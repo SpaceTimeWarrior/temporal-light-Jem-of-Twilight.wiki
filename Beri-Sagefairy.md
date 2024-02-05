@@ -2,9 +2,11 @@
 ***
 General information
 ====
-Real name: Beri sagefairy
+Real name: Berry sagefairy
 
 Age: 19
+
+Birthday: April 9th
 
 allies: [[Flare Lightbringer]],[[rose sagefairy]]
 
