@@ -8,6 +8,8 @@ aliases: the black death prince, the lunar blade, Flare Lightbringer
 
 Age: 32
 
+(marriage anniversary date: June 10th)
+
 parents: [[Thunder Lightbringer]], [[Rain Lightbringer]]
 
 children:([[Light Lightbringer]])
