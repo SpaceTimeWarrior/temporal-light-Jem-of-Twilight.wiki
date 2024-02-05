@@ -17,11 +17,17 @@ allies: [[Ember Burnfeather]], [[Cay nigh]],[[Dark Lightsbane]]
 
 sibling: [[Brier Wolfsbane]]
 
+Favorite food: Pizza, with a cheese sauce, black olives, and mushrooms, and bacon
+
+likes: old starships, electronics, projectile magic (though she will not admit it), video games.
+
+dislikes: theft, mind control, (she is uneasy with AI, but it is for the first reason and it ofthen makes mistakes otherwise she thinks it is a good thing), her sister.
+
 physical description
 ====
 race: [[Wolfcat]]
 
-sub-races:[[kitsune]].
+sub-races:[[kitsune]],[[shadowcat]]
 
 Sex: Female
 
@@ -45,3 +51,8 @@ Natural (external) Magic Level: 15
 Internal (Storage) Magic Level: 64
 
 Primary magic specialty(s): glow (sometimes referred as twilight magic), fire, earth(ground)
+
+***
+Bio
+=====
+A princess of Eather that is nearing age of succession. she is occasionally referred by [[pearlite wolfsbane]](her mother) as the twilight child even though this was before she had shown any signs of magic.
