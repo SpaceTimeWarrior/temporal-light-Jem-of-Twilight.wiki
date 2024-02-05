@@ -8,6 +8,8 @@ Alias: sunlight soldier
 
 Age: 15
 
+Birthday: March 10th
+
 children: none but occasionally helps [[Flare Lightbringer]] and [[jem lightbringer]] raise [[Light Lightbringer]] from chapter 2+ 
 
 names in parenthesis are from after chapter 1.
