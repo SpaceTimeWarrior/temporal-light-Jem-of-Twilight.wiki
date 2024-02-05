@@ -11,6 +11,8 @@ age: 22
 
 Birthday: September 20th
 
+marriage anniversary date: June 10th
+
 parents: [[Garnet Wolfsbane]], [[Pearlite Wolfsbane]]
 
 Children: [[Light Lightbringer]]
