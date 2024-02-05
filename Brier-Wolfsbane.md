@@ -6,6 +6,8 @@ Real name: Brier glacier wolfsbane
 
 Age: 19
 
+Birthday: May 26th
+
 parents: [[garnet wolfsbane]], [[pearlite wolfsbane]]
 
 allies: [[Cedric Burnfeather]]
