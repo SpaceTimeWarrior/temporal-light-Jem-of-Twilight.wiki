@@ -6,6 +6,8 @@ Real name: Unknown
 
 Age: 791
 
+Birthday: October 6th
+
 character names in parenthesis are post chapter 2.
 
 allies: ([[Flare Lightbringer]],[[Light Lightbringer]],[[Jem Lightbringer]]),[[Sire the resigned]],([[Dark Lightsbane]],[[Forge doublefire]]),[[Ember Burnfeather]]
