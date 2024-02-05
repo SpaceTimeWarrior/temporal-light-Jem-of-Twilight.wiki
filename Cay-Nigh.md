@@ -4,6 +4,8 @@ Real name: Cay Nigh
 
 Age: 48
 
+Birthday: February 23rd
+
 children: none
 
 allies: [[Jem Wolfsbane]], [[Pyre Deathripper]], [[Dark Lightsbane]]
