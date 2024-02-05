@@ -3,7 +3,10 @@
 General Information
 =====
 Name: Rain lightning Lightbringer
+
 Age: 66
+
+Birthday:September 24th
 
 children: [[Flare Lightbringer]]
 
