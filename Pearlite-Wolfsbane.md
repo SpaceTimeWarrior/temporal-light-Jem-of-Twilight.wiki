@@ -40,4 +40,4 @@ secondary magic specialty(s): Earth{ground}
 
 Bio
 =====
-Mother of Jem and Brier Wolfsbane. She is currently researching on conservation and medicine of monsters and humans. Some say she is working on cloning but that is just heresy. All that is known is she cares for both Jem and Brier but cannot go against Garnet.
+Mother of Jem and Brier Wolfsbane. She is currently researching on conservation and medicine of monsters and humans. Some say she is working on cloning but that is just heresy. All that is known is she cares for both Jem and Brier but cannot go against Garnet. The reason why she refers to jem as the twilight child is because jem was born on earth during the green flash of Twilight she used mind control to change the papers to state it was on a space station near earth instead.
