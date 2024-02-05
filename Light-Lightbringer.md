@@ -6,6 +6,8 @@ Real name: Crystal Light Lightbringer
 
 Age: 3 during chapter 3
 
+Birthday: May 13th
+
 this character is not born until after chapter 2.
 
 parents: [[Flare Lightbringer]],[[Jem Lightbringer]]
