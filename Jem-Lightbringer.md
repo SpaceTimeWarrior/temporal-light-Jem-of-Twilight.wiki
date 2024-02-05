@@ -9,6 +9,8 @@ Real name: Jem fracture wolfsbane
 
 age: 22
 
+Birthday: September 20th
+
 parents: [[Garnet Wolfsbane]], [[Pearlite Wolfsbane]]
 
 Children: [[Light Lightbringer]]
