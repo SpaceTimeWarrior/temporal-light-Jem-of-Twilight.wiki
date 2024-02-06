@@ -10,6 +10,9 @@ children: [[Jem Wolfsbane]] (lightbringer), [[Brier wolfsbane]]
 
 allies: [[Jem Wolfsbane]]  (lightbringer),[[Cay nigh]], ([[Light Lightbringer]]), [[Ember Burnfeather]], ([[Flare Lightbringer]]),[[Garnet Wolfsbane]]
 
+![GB version back](https://github.com/SpaceTimeWarrior/temporal-light-Jem-of-Twilight/blob/main/Wiki%20images/gb%20version/pearlite%20up.PNG)
+![GB version front](https://github.com/SpaceTimeWarrior/temporal-light-Jem-of-Twilight/blob/main/Wiki%20images/gb%20version/pearlite%20down.PNG)
+
 physical description
 ====
 race: [[kitsune]]
