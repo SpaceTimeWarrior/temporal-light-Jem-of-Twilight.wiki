@@ -16,6 +16,8 @@ adversaries: ([[Flare Lightbringer]])
 
 neutral but important: [[Jem Wolfsbane]]
 
+![GB version back](https://github.com/SpaceTimeWarrior/temporal-light-Jem-of-Twilight/blob/main/Wiki%20images/gb%20version/Brier%20up.PNG)
+![GB version front](https://github.com/SpaceTimeWarrior/temporal-light-Jem-of-Twilight/blob/main/Wiki%20images/gb%20version/Brier%20down.PNG)
 
 physical description
 ====
