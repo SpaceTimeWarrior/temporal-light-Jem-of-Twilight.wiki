@@ -16,6 +16,9 @@ names in parenthesis are from after chapter 1.
 
 allies: [[Flare Lightbringer]],([[jem lightbringer]],[[Cay nigh]],[[Light Lightbringer]]),[[Dark Lightsbane]].
 
+![GB version back](https://github.com/SpaceTimeWarrior/temporal-light-Jem-of-Twilight/blob/main/Wiki%20images/gb%20version/bright%20up.PNG)
+![GB version front](https://github.com/SpaceTimeWarrior/temporal-light-Jem-of-Twilight/blob/main/Wiki%20images/gb%20version/bright%20down.PNG)
+
 Physical description
 =====
 race: [[Human]]
