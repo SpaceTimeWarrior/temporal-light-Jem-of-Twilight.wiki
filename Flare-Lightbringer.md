@@ -20,6 +20,8 @@ allies: ([[Jem Wolfsbane]]), [[Sire the resigned]], [[Bright Signet]], ([[Dark L
 
 ![GB version back](https://github.com/SpaceTimeWarrior/temporal-light-Jem-of-Twilight/blob/main/Wiki%20images/gb%20version/Flare%20up.PNG)
 ![GB version front](https://github.com/SpaceTimeWarrior/temporal-light-Jem-of-Twilight/blob/main/Wiki%20images/gb%20version/flare%20down.PNG)
+![GBC version back](https://github.com/SpaceTimeWarrior/temporal-light-Jem-of-Twilight/blob/main/Wiki%20images/gbc%20version/flare%20up.PNG)
+![GBC version front](https://github.com/SpaceTimeWarrior/temporal-light-Jem-of-Twilight/blob/main/Wiki%20images/gbc%20version/flare%20down.PNG)
 
 physical description
 ====
