@@ -1,3 +1,4 @@
+![Temporal light intro card](https://github.com/SpaceTimeWarrior/temporal-light-Jem-of-Twilight/blob/main/Wiki%20images/gbc%20version/temporal_light_background.png)
 Welcome to the Temporal Light-Jem of Twilight wiki! select a link below to get started.
 
 Note this wiki is a work in progress I will be updating this multiple times over the development period.
@@ -9,5 +10,7 @@ Note this wiki is a work in progress I will be updating this multiple times over
 [Races](https://github.com/SpaceTimeWarrior/temporal-light-Jem-of-Twilight/wiki/Races)
 
 [Try the game demo](https://gamejolt.com/games/Temporal-Light-Jem-of-Twilight/847940)
+![GBC version screen](https://github.com/SpaceTimeWarrior/temporal-light-Jem-of-Twilight/blob/main/Wiki%20images/gbc%20version/title.png)
 
-[game jam version(moved to download)](https://timespacewarrior.itch.io/temporal-light-jem-of-twilight)
+[itch.io page(gamejam version moved to download)](https://timespacewarrior.itch.io/temporal-light-jem-of-twilight)
+![GB version](https://github.com/SpaceTimeWarrior/temporal-light-Jem-of-Twilight/blob/main/Wiki%20images/gb%20version/title.png)
