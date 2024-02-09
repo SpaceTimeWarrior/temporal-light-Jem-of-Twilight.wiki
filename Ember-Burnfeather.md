@@ -13,6 +13,8 @@ allies: [[Cedric Burnfeather]],[[Jem Wolfsbane]],[[Pyre Deathripper]]
 
 ![GB version back](https://github.com/SpaceTimeWarrior/temporal-light-Jem-of-Twilight/blob/main/Wiki%20images/gb%20version/ember%20up.PNG)
 ![GB version front](https://github.com/SpaceTimeWarrior/temporal-light-Jem-of-Twilight/blob/main/Wiki%20images/gb%20version/ember%20down.PNG)
+![GBC version back](https://github.com/SpaceTimeWarrior/temporal-light-Jem-of-Twilight/blob/main/Wiki%20images/gbc%20version/ember%20up.PNG)
+![GBC version front](https://github.com/SpaceTimeWarrior/temporal-light-Jem-of-Twilight/blob/main/Wiki%20images/gbc%20version/ember%20down.PNG)
 
 physical description
 ====
