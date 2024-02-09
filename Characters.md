@@ -1,6 +1,6 @@
 welcome to the characters page.
 
-[[Beri Sagefairy]]
+[[Berry Sagefairy]]
 
 [[Brier Wolfsbane]]
 
