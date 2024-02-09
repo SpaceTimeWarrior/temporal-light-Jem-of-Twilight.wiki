@@ -4,7 +4,7 @@ Real name: Rose sagefairy
 
 Age: 22
 
-allies: [[Flare Lightbringer]],[[Beri Sagefairy]]
+allies: [[Flare Lightbringer]],[[Berry Sagefairy]]
 
 physical description
 ====
