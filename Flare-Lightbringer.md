@@ -16,7 +16,7 @@ parents: [[Thunder Lightbringer]], [[Rain Lightbringer]]
 
 children:([[Light Lightbringer]])
 
-allies: ([[Jem Wolfsbane]]), [[Sire the resigned]], [[Bright Signet]], ([[Dark Lightsbane]]) [[Forge doublefire]], [[Beri Sagefairy]], ( [[Pyre Deathripper]])
+allies: ([[Jem Wolfsbane]]), [[Sire the resigned]], [[Bright Signet]], ([[Dark Lightsbane]]) [[Forge doublefire]], [[Berry Sagefairy]], ( [[Pyre Deathripper]])
 
 ![GB version back](https://github.com/SpaceTimeWarrior/temporal-light-Jem-of-Twilight/blob/main/Wiki%20images/gb%20version/Flare%20up.PNG)
 ![GB version front](https://github.com/SpaceTimeWarrior/temporal-light-Jem-of-Twilight/blob/main/Wiki%20images/gb%20version/flare%20down.PNG)
