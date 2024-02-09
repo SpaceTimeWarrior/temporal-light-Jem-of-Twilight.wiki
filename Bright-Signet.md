@@ -18,6 +18,8 @@ allies: [[Flare Lightbringer]],([[jem lightbringer]],[[Cay nigh]],[[Light Lightb
 
 ![GB version back](https://github.com/SpaceTimeWarrior/temporal-light-Jem-of-Twilight/blob/main/Wiki%20images/gb%20version/bright%20up.PNG)
 ![GB version front](https://github.com/SpaceTimeWarrior/temporal-light-Jem-of-Twilight/blob/main/Wiki%20images/gb%20version/bright%20down.PNG)
+![GBC version back](https://github.com/SpaceTimeWarrior/temporal-light-Jem-of-Twilight/blob/main/Wiki%20images/gbc%20version/bright%20up.PNG)
+![GBC version front](https://github.com/SpaceTimeWarrior/temporal-light-Jem-of-Twilight/blob/main/Wiki%20images/gbc%20version/bright%20down.PNG)
 
 Physical description
 =====
