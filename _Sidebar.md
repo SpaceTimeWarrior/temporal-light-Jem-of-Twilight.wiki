@@ -1,7 +1,7 @@
 [[Home]]
 
   1. [[characters]]
-     1. [[Beri Sagefairy]]
+     1. [[Berry Sagefairy]]
      2. [[Brier Wolfsbane]]
      3. [[Bright Signet]]
      4. [[Cay Nigh]]
