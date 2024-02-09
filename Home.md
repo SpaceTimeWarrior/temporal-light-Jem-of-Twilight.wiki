@@ -5,10 +5,13 @@ Welcome to the Temporal Light-Jem of Twilight wiki! select a link below to get s
 Note this wiki is a work in progress I will be updating this multiple times over the development period.
 
 [Characters](https://github.com/SpaceTimeWarrior/temporal-light-Jem-of-Twilight/wiki/Characters)
+![Character icon](https://github.com/SpaceTimeWarrior/temporal-light-Jem-of-Twilight/blob/main/Wiki%20images/gbc%20version/jem%20down.PNG)
 
 [Worlds](https://github.com/SpaceTimeWarrior/temporal-light-Jem-of-Twilight/wiki/Worlds)
+![worlds icon](https://github.com/SpaceTimeWarrior/temporal-light-Jem-of-Twilight/blob/main/Wiki%20images/gbc%20version/worlds.png)
 
 [Races](https://github.com/SpaceTimeWarrior/temporal-light-Jem-of-Twilight/wiki/Races)
+![Races icon](https://github.com/SpaceTimeWarrior/temporal-light-Jem-of-Twilight/blob/main/Wiki%20images/gbc%20version/cedric%20down.PNG)
 
 [Try the game demo](https://gamejolt.com/games/Temporal-Light-Jem-of-Twilight/847940)
 ![GBC version screen](https://github.com/SpaceTimeWarrior/temporal-light-Jem-of-Twilight/blob/main/Wiki%20images/gbc%20version/title.png)
