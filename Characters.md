@@ -1,34 +1,34 @@
 welcome to the characters page.
 
-[[Berry Sagefairy]]
+[[Berry Sagefairy]] 
 
-[[Brier Wolfsbane]]
+[[Brier Wolfsbane]] ![Brier Image](https://github.com/SpaceTimeWarrior/temporal-light-Jem-of-Twilight/blob/main/Wiki%20images/gbc%20version/brier%20down.PNG)
 
-[[Bright Signet]]
+[[Bright Signet]] ![Bright image](https://github.com/SpaceTimeWarrior/temporal-light-Jem-of-Twilight/blob/main/Wiki%20images/gbc%20version/bright%20down.PNG)
 
 [[Cay Nigh]]
 
-[[Cedric Burnfeather]]
+[[Cedric Burnfeather]] ![Cedric image](https://github.com/SpaceTimeWarrior/temporal-light-Jem-of-Twilight/blob/main/Wiki%20images/gbc%20version/cedric%20down.PNG)
 
-[[Dark Lightsbane]]
+[[Dark Lightsbane]] ![Dark image](https://github.com/SpaceTimeWarrior/temporal-light-Jem-of-Twilight/blob/main/Wiki%20images/gbc%20version/dark%20overworld.PNG)
 
-[[Ember Burnfeather]]
+[[Ember Burnfeather]] ![Ember image](https://github.com/SpaceTimeWarrior/temporal-light-Jem-of-Twilight/blob/main/Wiki%20images/gbc%20version/ember%20down.PNG)
 
-[[Flare Lightbringer]]
+[[Flare Lightbringer]] ![Flare image](https://github.com/SpaceTimeWarrior/temporal-light-Jem-of-Twilight/blob/main/Wiki%20images/gbc%20version/flare%20down.PNG)
 
 [[Forge Doublefire]]
 
-[[Garnet Wolfsbane]]
+[[Garnet Wolfsbane]] ![Garnet image](https://github.com/SpaceTimeWarrior/temporal-light-Jem-of-Twilight/blob/main/Wiki%20images/gbc%20version/garnet%20down.PNG)
 
-[[Jem Wolfsbane]]
+[[Jem Wolfsbane]] ![Jem Image](https://github.com/SpaceTimeWarrior/temporal-light-Jem-of-Twilight/blob/main/Wiki%20images/gbc%20version/jem%20down.PNG)
 
-[[Jem Lightbringer]]
+[[Jem Lightbringer]] ![Jem Image](https://github.com/SpaceTimeWarrior/temporal-light-Jem-of-Twilight/blob/main/Wiki%20images/gbc%20version/jem%20down.PNG)
 
-[[Light Lightbringer]]
+[[Light Lightbringer]] ![Light image](https://github.com/SpaceTimeWarrior/temporal-light-Jem-of-Twilight/blob/main/Wiki%20images/gbc%20version/light%20down.PNG)
 
-[[Pearlite Wolfsbane]]
+[[Pearlite Wolfsbane]] ![Pearlite image](https://github.com/SpaceTimeWarrior/temporal-light-Jem-of-Twilight/blob/main/Wiki%20images/gbc%20version/pearlite%20down.PNG)
 
-[[Pyre Deathripper]]
+[[Pyre Deathripper]] 
 
 [[Rain Lightbringer]]
 
