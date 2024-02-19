@@ -1,9 +1,9 @@
 welcome to the worlds page.
 
-[[Eather]]
+[[Eather]] ![Eather image](https://github.com/SpaceTimeWarrior/temporal-light-Jem-of-Twilight/blob/main/Wiki%20images/gbc%20version/worlds.png)
 
 [[Luna]]
 
 [[Earth]]
 
-go to [[Home]]
+go to [[Home]] ![home image](https://github.com/SpaceTimeWarrior/temporal-light-Jem-of-Twilight/blob/main/Wiki%20images/gbc%20version/worlds.png)
