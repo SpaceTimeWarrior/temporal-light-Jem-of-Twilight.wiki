@@ -13,10 +13,13 @@ Jem looks throughout the castle to no avail. she then has a scary thought of loo
 Jem wakes up on a mountaintop. where two kitsune are in front of her. in this one is [[blair foxend]] the other is [[sune foxend]] and both are Jem's ancestors. they task Jem to build a vessel capable of exceeding the speed of light. and then stating their time is up.
 
 Jem then wakes up in a hospital room in a lot of pain. she finds out she only has a bra and underwear. she then finds her dress and puts it on. she then talks to flare who was waiting in the waiting room outside. 
+
 if Jem decides to go back to sleep
+
 Jem is woken up by an explosion nearby the hanger. as she approached, she seen the hanger seriously damaged. and when she looked down at the maintenance bay Jem found flare's head separated from the body. (charred from the neck). Jem then sees crystal crying on the floor. Jem first thought of killing crystal but stopped when she partially read crystal's mind and found out she did not mean to kill flare. the next night when she falls asleep.
 Jem wakes up on a mountaintop. where two kitsune are in front of her. in this one is [[blair foxend]] the other is [[sune foxend]] and both are Jem's ancestors. they task Jem to build a vessel capable of exceeding the speed of light. and then stating their time is up.
 the remaining part of the chapter is similar just replace crystal being hurt with flare. and anything with flare's dialog with bright.
+
 
 she asks for an emergency meeting with [[Thunder Lightbringer]], [[Rain Lightbringer]], [[garnet wolfsbane]], and [[pearlite wolfsbane]]. at this meeting Jem asks that crystal's raw magical power remains a secret and that she/flare was injured by her ship's guns with experimental firepower. 
 
