@@ -4,4 +4,4 @@ these spells are important to jem's quest or are important to the series
 2. [[Hyper lock spell]]
 3. [[Temporal Light Spell]]
 
-[[home]]
+[[home]] ![home image](https://github.com/SpaceTimeWarrior/temporal-light-Jem-of-Twilight/blob/main/Wiki%20images/gbc%20version/worlds.png)
