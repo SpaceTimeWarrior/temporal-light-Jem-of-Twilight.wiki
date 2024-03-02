@@ -1,7 +1,11 @@
 main worlds: Eather, luna, Earth
+
 time frame: 4 months.
+
 anything in parenthesis is information revealed later.
+
 chapter 1 The unconventional wedding part 1
+
 as [[Jem wolfsbane]] is getting close to the age of 21 [[pearlite wolfsbane]] and [[garnet wolfsbane]] put an ultimatum for her to get married to someone of royal birth. Jem walks over to the new temporary house made for her. disapproves of the floor tiling and walks back to the throne room to complain. garnet and pearlite are nowhere to be found but the family sword firefight is left with a note that says that they will be out, and she is to look after her sister and find love. Jem then looks at the time and realizes she is late for class. //optional side quest: find a rug dealer and buy rugs for the house// Jem goes to class and talks with [[ember Burnfeather]]. ember then returns Jem her book of fireballs. when Jem leaves the school, she is kidnaped and knocked unconscious.
 
 Jem wakes up in a cell on luna and immediately tries to break out. soon after she breaks out a mysterious voice calls out from the cell across from her. (both use a light form of hypnosis) she releases [[Flare Lightbringer]] from his cell, and both agree to watch over the other until they leave the lunar dungeon. They end up finding Jem's personal ship the intrepid flyer. flare takes the controls of the ship. and soon after [[bright signet]] (flare's assistant) attacks Jem and locks the access door. 
@@ -41,6 +45,7 @@ least try to break
 the banishment.
 
 chapter 2 The unconventional wedding part 2
+
 Jem arrives at the Lightbringer palace on Earth, but no one was in sight. she then walked to the throne room and inspects the thrones (do not sit in any if the choice is available because it will be an instant death) she then goes back into the entrance chamber where she is then confronted by [[Cedric Burnfeather]] who questions why she is there. after the battle or if you managed to talk long enough the current king of Earth comes in and asks for a private audience if she did not kill Cedric. you find out that the solar council did the banishment, but he is going to put in an exemption. (Cedric is the reason why he is banished as he blamed a crime, he committed on flare at a young age. this led to flare taking to a life of crime until Jem first talked to him)
 
 Jem arrives back at luna and gets a call from ember to pick up her books from class to catch up on coursework. //optional side quest: use the intrepid flyer to go back to Eather and pick up books. note you could kill if you killed Cedric but don't go too crazy oy it is potentially a death.
