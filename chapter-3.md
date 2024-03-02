@@ -30,4 +30,4 @@ Jem finds the book of forbidden spells and locks away light's magic away. this s
 
 Jem then opens the secret room in the hanger bay (the one that was destroyed) Jem builds the plans for the temporal knife (via minigame if dev time permits else by dialog). she then burns the book of forbidden spells but before copying the temporal light spell and putting it in her secret library. this is done to protect it from falling into the wrong hands.
 
-chapter 3 ends with Jem asking Billy to expand the castle and luna. (Billy is the antagonist in the game https://gamejolt.com/games/Temporal-Light-jems-magic-lesson/852033) and luna will change when leaving the world. the music will also change from unknown wilds to lunabound(jem's theme).
+chapter 3 ends with Jem asking Billy to expand the castle and luna. (Billy is the antagonist in the game https://gamejolt.com/games/Temporal-Light-jems-magic-lesson/852033 after which he is in Jem's debt from preventing Flare from killing him) and luna will change when leaving the world. the music will also change from unknown wilds to lunabound(Jem's theme).
