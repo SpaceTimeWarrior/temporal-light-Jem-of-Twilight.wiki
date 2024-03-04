@@ -1,4 +1,5 @@
 1. when jem reentered the eatherian throne room calling the wedding off(chapter 1)
+
    Flare left the
    planet. Jem sent 
    a video message
@@ -25,6 +26,7 @@
    sleep at age 450
 
 2. when jem lied on her name to cedric(chapter 2)
+
    and so Jem was 
    executed for
    attempting to
@@ -38,6 +40,7 @@
    that followed.
 
 3. when killing cedric and going on a murder spree at the school and killing jem(chapter 2)
+
    Jem tried to steal
    Ember's egg. After
    the first murder
@@ -67,6 +70,7 @@
    friend.
 
 4. when killing cedric then only killing ember at the magic school then deciding to turn herself in(chapter 2)
+
    Jem turned herself
    and confessed for
    her crimes. She got
@@ -153,6 +157,7 @@
    ;)
 
 5. when killing cedric then only killing ember at the magic school then taking the egg for food(chapter 2)
+
    And Jem left 
    Eather. to make
    Flare a good
@@ -198,6 +203,7 @@
    organization.
 
 6. when killing cedric then only killing ember at the magic school then taking the egg(chapter 2)
+
    Jem managed to 
    sneak the egg to
    luna and after
