@@ -18,3 +18,5 @@ Note this wiki is a work in progress I will be updating this multiple times over
 
 [itch.io page(gamejam version moved to download)](https://timespacewarrior.itch.io/temporal-light-jem-of-twilight)
 ![GB version](https://github.com/SpaceTimeWarrior/temporal-light-Jem-of-Twilight/blob/main/Wiki%20images/gb%20version/title.png)
+
+browse the development history of the game's series: https://github.com/SpaceTimeWarrior/Temporal-Light-series/tree/main
