@@ -1,3 +1,4 @@
+this file has some corruption. most is fine but there are some parts unknown.
 1. when jem reentered the eatherian throne room calling the wedding off(chapter 1)
 
    Flare left the
@@ -24,6 +25,11 @@
    past away 
    peacefully in her
    sleep at age 450
+   
+    
+    b4788fd41789ad4760d08da80103d23b
+    cbed7f2ca80af0724d0cf41cc928e213
+    059074dba3ae41022bd34bae1e9d0a5c
 
 2. when jem lied on her name to cedric(chapter 2)
 
@@ -38,6 +44,8 @@
    failed and Flare
    died in the war
    that followed.
+
+    c5e84dbeeff0d6f3f5a14f6a5d394394
 
 3. when killing cedric and going on a murder spree at the school and killing jem(chapter 2)
 
@@ -68,6 +76,13 @@
    she felt guilty 
    for killing her
    friend.
+
+    d360fa5dc802c3693eebca0995ee58df
+    1efb38c66b257bd132e980ff93898596
+    81fdd8c536042d9f9ff18e1bdcbf3a89
+    788de6cd80c123e217bb0d07ea3265df
+    6747832becfc63d6c98225e8f0c19b6b
+    b4676ab0809f645c447830b6daad2649
 
 4. when killing cedric then only killing ember at the magic school then deciding to turn herself in(chapter 2)
 
@@ -156,6 +171,10 @@
    be a coincidence.
    ;)
 
+     
+    5549ac408336d2ebe5cccf57a922dc98 ;)
+    24acfc100ec76321192618e6f0128043
+
 5. when killing cedric then only killing ember at the magic school then taking the egg for food(chapter 2)
 
    And Jem left 
@@ -202,6 +221,12 @@
    criminal 
    organization.
 
+    92832c945e332c4b68e96bc3c8ac144a
+    909a232464de289f0deea6b492121752
+    8071af3b0ff8e6503637a8516cc30999
+    25f3b33aaa9c73ce0659bf30ec8a1870
+    759d12996d343db47751054e949d360d
+
 6. when killing cedric then only killing ember at the magic school then taking the egg(chapter 2)
 
    Jem managed to 
@@ -237,3 +262,10 @@
    and so Jem, Flare,
    and Flame lived
    happily ever after
+
+    92832c945e332c4b68e96bc3c8ac144a
+    e7b3646e19f979589999e454f481dea9
+    8071af3b0ff8e6503637a8516cc30999
+    44e9e52dfe6b7acbfebd93ba2f4be5d2
+    759d12996d343db47751054e949d360d
+    
