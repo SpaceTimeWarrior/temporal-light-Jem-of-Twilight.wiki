@@ -49,4 +49,4 @@ Primary magic specialty(s): mental, plant
 
 BIO
 =====
-This is the problem child of the wolfsbane family. She is also the person who has the best knowledge of technology in the family. She has been known to cause mischief to her sister [[jem wolfsbane]]. 
+This is the problem child of the wolfsbane family. She is also the person who has the best knowledge of technology in the family. She has been known to cause mischief to her sister [[jem wolfsbane]]. She is a excellent user of mind magic but unlike jem who also inherited this trait, takes no issue in using this magic to their fullest. This is the primary reason why she is more powerful at that magic. There are rumors that she has been the mastermind of the whole game's events.
