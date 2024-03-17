@@ -46,3 +46,7 @@ Natural (external) Magic Level: 9
 Internal (Storage) Magic Level: 90
 
 Primary magic specialty(s): mental, plant
+
+BIO
+=====
+This is the problem child of the wolfsbane family. She is also the person who has the best knowledge of technology in the family. She has been known to cause mischief to her sister [[jem wolfsbane]]. 
