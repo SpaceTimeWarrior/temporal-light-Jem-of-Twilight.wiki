@@ -7,7 +7,7 @@ Average height: 4-6 ft., 1.2192- 1.8288 m
 
 Average weight: 100-200lbs.
 
-Average lifespan: 500 Years
+Average lifespan: 500 Years however it can extend to over 2000 years. 
 
 Heritage: [[Homo-magica]] with canine specifically fox ancestry
 
