@@ -31,7 +31,7 @@ Sex: Male.
 
 skin color:  Caucasian white
 
-hair color:  light grey (used to be black)
+hair color:  black
 
 eye color: blue
 
