@@ -47,3 +47,6 @@
      3. [[chapter 4]]
      4. [[chapter 5]]
      5. [[bad endings]]
+  6. [[miscellaneous]]
+     1. [[magic system]]
+     2. [[history]]
