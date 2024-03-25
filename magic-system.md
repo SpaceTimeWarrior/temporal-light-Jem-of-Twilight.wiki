@@ -34,4 +34,7 @@ steam             fire + water
 
 Any other types are tertiary types which means they use more than two types. For secondary types you add all primary type's resistances and weaknesses. Then multiply by .5 for resistances and 2 for weaknesses repeat the multiplication by the number calculated for resistances and weaknesses. Then multiply the resistances and the weaknesses together. That end result is the multiplier before the primary type bonus. Below is a chart of secondary types (poly is if all types where added and normal is a non-magical attack).
 
+
 ![Type multiplier chart](https://github.com/SpaceTimeWarrior/temporal-light-Jem-of-Twilight/blob/main/Wiki%20images/magic%20type%20multiplier.PNG)
+
+this was not used in the GB version due to the complexity of the system.
