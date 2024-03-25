@@ -37,7 +37,7 @@ Any other types are tertiary types which means they use more than two types. For
 
 ![Type multiplier chart](https://github.com/SpaceTimeWarrior/temporal-light-Jem-of-Twilight/blob/main/Wiki%20images/magic%20type%20multiplier.PNG)
 
-this was not used in the GB version due to the complexity of the system.
+this was not used in the GB version due to the complexity of the system. Dimensional magic is powerful BUT, in most cases, it usually is not an attack-based magic and is very Nihilistic in nature. Most don't last very long and may do more damage to the user than the target.
 
 The internal magic level of someone can be predicted by bloodlines. This is done by averaging the two internal magic levels.
 for this pure Homo-Magica is considered non magical. If the parents contain a magical and non-magical each is considered 3/4 a person; the formula is(p1+p2)/1.5. The natural level is also predicted the same way. If the levels are not known use the generic race values.
