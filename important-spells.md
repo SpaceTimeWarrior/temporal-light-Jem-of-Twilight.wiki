@@ -6,4 +6,6 @@ unless specified by the spell all casters/users are immune to the spell's effect
 3. [[Temporal Light Spell]]
 4. [[perfect sphere]]
 
+[[magic system]]
+
 [[home]] ![home image](https://github.com/SpaceTimeWarrior/temporal-light-Jem-of-Twilight/blob/main/Wiki%20images/gbc%20version/worlds.png)
