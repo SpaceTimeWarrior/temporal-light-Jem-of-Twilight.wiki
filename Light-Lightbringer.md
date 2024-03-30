@@ -51,3 +51,5 @@ while the end text of chapter 2 was not true but by the end of chapter 3 it is e
 Bio
 =====
 the child of jem and flare lightbringer. all that can be told is in chapter 3 she has an incident that causes jem and flare to try to restrain her power. she is also the first monster legally born on earth after the Hyperion war as after all monsters were forbidden to be born on Earth. [[Thunder Lightbringer]] repealed the law soon after jem and flare where married.
+
+![power calculations.](https://github.com/SpaceTimeWarrior/temporal-light-Jem-of-Twilight/blob/main/Wiki%20images/light.png)
