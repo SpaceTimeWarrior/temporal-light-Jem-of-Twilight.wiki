@@ -41,6 +41,7 @@
      1. [[fireball]]
      2. [[Hyper lock spell]]
      3. [[Temporal Light Spell]]
+     4. [[perfect sphere]]
   5. [[chapter spoilers]]
      1. [[chapter 1 and 2]]
      2. [[chapter 3]]
