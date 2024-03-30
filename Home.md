@@ -22,3 +22,6 @@ Note this wiki is a work in progress I will be updating this multiple times over
 browse the development history of the game's series: https://github.com/SpaceTimeWarrior/Temporal-Light-series/tree/main
 
 browse the youtube channel of the developer: https://www.youtube.com/channel/UCkk7ST-6N3qb0zsP_WvcjlQ
+
+any links in orange means I haven't added the page yet.
+blue links are fine.
