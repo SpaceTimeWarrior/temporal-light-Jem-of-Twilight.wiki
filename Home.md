@@ -25,3 +25,5 @@ browse the youtube channel of the developer: https://www.youtube.com/channel/UCk
 
 any links in orange means I haven't added the page yet.
 blue links are fine.
+
+YW55dGhpbmcgImNvcnJ1cHRlZCIgaXMgY2Fubm9uIGFuZCBjYW4gYmUgdXNlZCB3aXRob3V0IG5lZWRpbmcgdG8gZmluZCBpdCBpbiB0aGUgZ2FtZSAoYXMgbWFueSB3b24ndCBiZSBvciBoYXZlIHZlcnkgbGl0dGxlIHRvIGRvIHdpdGggdGhlIGNvcnJ1cHRlZCBkYXRhKS4Kc29tZSBkYXRhIG1heSByZXF1aXJlIGJhY2t0cmFja2luZyB0byBmaWd1cmUgdGhlIHdob2xlIGRhdGEuIA==
