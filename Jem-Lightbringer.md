@@ -56,6 +56,7 @@ Natural (external) Magic Level: 15
 Internal (Storage) Magic Level: 64
 
 Primary magic specialty(s): glow (sometimes referred as twilight magic), fire, earth(ground)
+Secondary specialty:electric magic(a rarity)
 
 corrupted Data and a DNA. sequence?
 dGhlIGZvbGxvd2luZyBzZWN0aW9uIHVzZXMgdGhpcyBmb3JtYXQKRz0wCkM9MQpBPTIKVD0zCmRlY29kaW5nIHN0ZXBzCnN0YXJ0IGluIGJhc2UgNCAKY29udmVydCB0byBoZXhhZGVjaW1hbApoZXhhZGVjaW1hbCB0byBhc2NpaQ==
