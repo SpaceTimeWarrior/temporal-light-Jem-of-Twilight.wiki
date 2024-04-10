@@ -59,6 +59,9 @@ Internal (Storage) Magic Level: 64
 
 Primary magic specialty(s): glow (sometimes referred as twilight magic), fire, earth(ground)
 
+Secondary specialty:electric magic(a rarity)she has not been taught projectile magic for this type yet.
+
+
 ***
 Bio
 =====
