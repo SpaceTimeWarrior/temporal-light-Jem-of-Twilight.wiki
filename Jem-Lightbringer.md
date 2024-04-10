@@ -46,6 +46,8 @@ height: 4’6” or 1.3716 m
 
 weight: 150 lbs.
 
+Very physically strong for a female wolfcat. Partially gained from building the intrepid flyer mostly by herself(she had help with the frame but not the primary engine). Relative to a human her raw strength is equivalent to a Olympic male weight lifter.(part of the reason everytime she is knocked unconscious no one did it directly in front of her).
+
 ***
 Magic
 =====
