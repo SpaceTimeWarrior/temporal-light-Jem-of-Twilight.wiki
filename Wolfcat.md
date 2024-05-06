@@ -5,7 +5,7 @@ Basic Information
 Average height: 4-6 ft., 1.2192- 1.8288 m
 Average weight: 100-200lbs.
 Average lifespan: 250 Years
-Heritage: [[Homo-magica]] with canine and feline ancestry
+Heritage: [[Homo-magica]] with canine/vulpine(foxes) and feline ancestry
 
 Sensory information of note
 =====
