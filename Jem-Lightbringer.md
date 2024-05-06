@@ -30,7 +30,7 @@ physical description
 ====
 race: [[Wolfcat]]
 
-sub-races:[[kitsune]],[[shadowcat]].
+sub-races: brown-fox [[kitsune]],midnight [[shadowcat]].
 
 Sex: Female
 
