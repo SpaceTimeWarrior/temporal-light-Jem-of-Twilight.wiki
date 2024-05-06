@@ -46,8 +46,9 @@ height: 4’6” or 1.3716 m
 
 weight: 150 lbs.
 
-Very physically strong for a female wolfcat. Partially gained from building the intrepid flyer mostly by herself(she had help with the frame but not the primary engine). Relative to a human her raw strength is equivalent to a Olympic male weight lifter.(part of the reason everytime she is knocked unconscious no one did it directly in front of her).
+Very physically strong for a female wolfcat. Partially gained from building the intrepid flyer mostly by herself (she had help with the frame but not the primary engine). Relative to a human her raw strength is equivalent to an Olympic male weightlifter. part of the reason everytime she is knocked unconscious no one did it directly in front of her).
 
+the reason why her outfit is a bright yellow is due to a light enchantment placed on it. this allows her to change the thickness outfit (it is completely bulletproof if she where to remove it the outfit will grow to 10X the thickness and weight) but the primary ability is to choose which form she takes (her race has two forms a daytime and nighttime form). as such she prefers to take her daytime form.
 ***
 Magic
 =====
@@ -56,7 +57,7 @@ Natural (external) Magic Level: 15
 Internal (Storage) Magic Level: 64
 
 Primary magic specialty(s): glow (sometimes referred as twilight magic), fire, earth(ground)
-Secondary specialty:electric magic(a rarity)
+Secondary specialty: electric magic (a rarity since it is a combination of multiple magic elements)
 
 corrupted Data and a DNA. sequence?
 dGhlIGZvbGxvd2luZyBzZWN0aW9uIHVzZXMgdGhpcyBmb3JtYXQKRz0wCkM9MQpBPTIKVD0zCmRlY29kaW5nIHN0ZXBzCnN0YXJ0IGluIGJhc2UgNCAKY29udmVydCB0byBoZXhhZGVjaW1hbApoZXhhZGVjaW1hbCB0byBhc2NpaQ==
