@@ -12,7 +12,7 @@
      9. [[Forge Doublefire]]
      10. [[Garnet Wolfsbane]]
      11. [[Jem Wolfsbane]], [[Jem Lightbringer]]
-     12. [[Light Lightbringer]]
+     12. [[crystal Light Lightbringer]]
      13. [[Pearlite Wolfsbane]]
      14. [[Pyre Deathripper]]
      15. [[Rain Lightbringer]]
