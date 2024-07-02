@@ -1,6 +1,7 @@
 #chatacters #female #kitsune #canine #vulpine
 ***
-
+General information
+=====
 Real name: Blair seed highclaw Foxend
 
 Age: 30 on death during the hyperion war.
@@ -40,6 +41,9 @@ Bio
 =====
 Ancestor to [[pearlite wolfsbane]] and was the first queen of Eather. she was assassinated soon after the Hyperion attack on earth during a peace talk.
 
+both her and [[Sune Foxend]] are afterimage ghosts generated from the Hyperion beam (anyone that died on earth within 2 years of it became a after image. only blood family members and the Lightbringer family are able to see/hear/interact with them)
+
+=====
 
 this file seems to be corrupted
 
