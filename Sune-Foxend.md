@@ -39,3 +39,5 @@ Primary magic specialty(s): fire, mental
 Bio
 =====
 Ancestor to [[pearlite wolfsbane]] and was the first king of Eather. He was killed by the Hyperion beam when it was fired upon [[Earth]]
+
+both him and [[Blair Foxend]] are afterimage ghosts generated from the Hyperion beam (anyone that died on earth within 2 years of it became a after image. only blood family members and the Lightbringer family are able to see/hear/interact with them)
