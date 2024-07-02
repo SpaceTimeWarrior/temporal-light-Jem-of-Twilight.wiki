@@ -1,6 +1,7 @@
 #chatacters #male #kitsune #canine #vulpine
 ***
-
+General Information
+=====
 Real name: Sune burn highclaw Foxend
 
 Age: 32 on death during the hyperion war.
