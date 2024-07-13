@@ -48,7 +48,7 @@ chapter 2 The unconventional wedding part 2
 
 Jem arrives at the Lightbringer palace on Earth, but no one was in sight. she then walked to the throne room and inspects the thrones (do not sit in any if the choice is available because it will be an instant death) she then goes back into the entrance chamber where she is then confronted by [[Cedric Burnfeather]] who questions why she is there. after the battle or if you managed to talk long enough the current king of Earth comes in and asks for a private audience if she did not kill Cedric. you find out that the solar council did the banishment, but he is going to put in an exemption. (Cedric is the reason why he is banished as he blamed a crime, he committed on flare at a young age. this led to flare taking to a life of crime until Jem first talked to him)
 
-Jem arrives back at luna and gets a call from ember to pick up her books from class to catch up on coursework. //optional side quest: use the intrepid flyer to go back to Eather and pick up books. note you could kill if you killed Cedric but don't go too crazy oy it is potentially a death.
+Jem arrives back at luna and gets a call from ember to pick up her books from class to catch up on coursework. //optional side quest: use the intrepid flyer to go back to Eather and pick up books. note you could kill if you killed Cedric but don't go too crazy or it is potentially a death/bad end.
 then go back to luna// enter the throne access on luna to end the chapter.
 
 chapter intermediate dialog
