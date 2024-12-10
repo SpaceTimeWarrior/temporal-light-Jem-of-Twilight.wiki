@@ -8,7 +8,7 @@ aliases: the black death prince, the lunar blade, Flare Lightbringer
 
 Age: 32
 
-Birthday: November 25th
+Birthday: November 23rd
 
 (marriage anniversary date: June 10th)
 
