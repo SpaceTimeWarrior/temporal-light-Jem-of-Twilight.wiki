@@ -94,7 +94,7 @@ Transformation Rules
 Transformation triggers: at will
 
 The transformation is painless and near instant.
-
+there is one exception however if someone uses a uv-light at very high and specific wavelength frequencies and high intensities can forcibly change the form however this is as painful as hydrochloric acid hitting that area.this will not kill however but will cause pain.these frequencies usually don't reach through a atmosphere. in most cases this almost never happens naturally. this is the reason why most starships since before the hyperion war have a uv shield. this rece is not exclusive to this wavelength but is the most common.
 
 Exceptions that prevent transformation: there is a ½ to an hour cooldown, entering into spiritual areas in which case the daytime form is transformed into regardless of the cooldown, low magic power, heavy magic power reduction caused by recent amputation, or curses.
 
