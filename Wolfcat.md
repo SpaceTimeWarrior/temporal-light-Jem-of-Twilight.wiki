@@ -61,7 +61,7 @@ Transformation Rules
 Transformation triggers: light or lack of it
 
 The transformation is painless and near instant.
-
+there is one exception however if someone uses a uv-light at very high and specific wavelength frequencies and high intensities can forcibly change the form however this is as painful as hydrochloric acid hitting that area.this will not kill however but will cause pain.these frequencies usually don't reach through a atmosphere. in most cases this almost never happens naturally. this is the reason why most starships since before the hyperion war have a uv shield.
 (This is not used in the GB versions due to hardware and story limitations)
 
 Neutral lighting: Daytime form.
