@@ -38,9 +38,13 @@ the current king of [[Eather]] and is the father to both Jem and brier. He is th
 --------------
 
 Temporal Light side stories
+
 Name: Taming of Garnet
+
 Timeframe: immediately after chapter 1 of jem of Twilight after jem left Eather
+
 Starting location: Wolfsbane castle
+
 Garnet and pearlite are in the throne room arguing
 
 Garnet: Pearlite WHY DID YOU FORCE ME TO GIVE A BLESSING TO JEM. YOU KNOW HOW I FEEL ABOUT THE GUY
