@@ -35,6 +35,8 @@ Bio
 =====
 the current king of [[Eather]] and is the father to both Jem and brier. He is the one pushing for Jem to take the throne. Although he likes Jem, he likes Brier’s AI. and he does not know how it works to the point he made it a requirement in some areas (even if it is detrimental for any business)
 
+--------------
+
 Temporal Light side stories
 Name: Taming of Garnet
 Timeframe: immediately after chapter 1 of jem of Twilight after jem left Eather
