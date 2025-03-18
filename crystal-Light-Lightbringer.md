@@ -52,6 +52,19 @@ Bio
 =====
 the child of jem and flare lightbringer. all that can be told is in chapter 3 she has an incident that causes jem and flare to try to restrain her power. she is also the first monster legally born on earth after the Hyperion war as after all monsters were forbidden to be born on Earth. [[Thunder Lightbringer]] repealed the law soon after jem and flare where married.
 
+Name Origin
+=====
+Crystal- a form of gemstone 
+
+Light - self explanatory
+
+Lightbringer- this is a two part last name
+
+Light - self explanatory
+
+bringer - to bring or to give
+
+
 ![power calculations.](https://github.com/SpaceTimeWarrior/temporal-light-Jem-of-Twilight/blob/main/Wiki%20images/light.png)
 
 a corrupted segment appeared.
