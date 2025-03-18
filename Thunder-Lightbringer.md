@@ -34,3 +34,13 @@ Internal (Storage) Magic Level: 600
 Bio
 =====
 Current king of Earth and [[flare Lightbringer]]'s father. compared to his wife [[rain lightbringer]] he is generally more forgiving (in many cases is the one asking for forgiveness for his wife's...actions). the solar council forced him to banish flare against his will ([[Cedric Burnfeather]] interfering with governmental actions).
+
+NAME ORIGIN
+=====
+Thunder - the sound generated from lightning
+
+Lightbringer- this is a two part last name
+
+Light - self explanitory
+
+bringer - to bring or to give
