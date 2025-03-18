@@ -39,3 +39,9 @@ Primary magic specialty(s): fire
 Bio
 =====
 he is the weapons specialist of flare's group. his biggest problem is he accidentally activates the weaponry due to the fact he is made of fire. during the events of chapter 1 and 2 he is starting the process of making an alliance with Venus.
+
+NAME ORIGIN
+=====
+Forge - to make usually by fire. it can also mean to falsify
+
+doublefire - two fires or two flames
