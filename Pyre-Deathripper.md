@@ -43,5 +43,8 @@ Bio
 ======
 she is a beginner lawyer that [[Ember burnfeather]] trusts, her main practice is in solar council affairs. while it is unknown when ember and pyre met many theorize, it may have been at the Etherian school of magic as students, but the true answer resides with the two of them. Pyre is of a monster type that can do most forms of magic. another common rumor is the Deathripper name is a relative of the infamous count Dracula, but this is just a coincidence that both are of high nobility and are [[vampire]]s.
 
+NAME ORIGIN
+=====
+Pyre - another word for fire or flame and is typically large
 
-
+Deathripper - literally means to rip apart death. another variation is they rip their enemies apart to their death
