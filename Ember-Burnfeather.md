@@ -43,3 +43,13 @@ Primary magic specialty(s): fire, ice(secretly)
 Bio
 =====
 she has been [[Jem Wolfsbane]]'s friend since Jem was a child. and she was the librarian at the school Jem attended. she has acted more like a mother to Jem more than Jem's mother [[Pearlite Wolfsbane]]. 
+
+NAME ORIGIN
+=====
+Ember - another name for fire typically a small fire. the other origin is a variation of the English name amber which is fossilized tree sap
+
+Burnfeather - a two part last name
+
+Burn - a form of injury when in contact with high heat
+
+feather - appendage that birds have and are covered in that allow them with the ability to fly
