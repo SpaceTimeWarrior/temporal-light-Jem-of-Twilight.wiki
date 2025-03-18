@@ -41,7 +41,7 @@ Garnet - a form of rock that is typically dark red
 
 rocky - this is used to mean hard or unmoving
 
-wolfsbane - this is a two part name this mostly is from her father
+wolfsbane - this is a two part name this mostly is from his father
 
 wolf - a member of the canine family that has yet to have any domestication of the species has been done yet
 
