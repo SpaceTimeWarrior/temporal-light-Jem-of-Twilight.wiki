@@ -39,3 +39,7 @@ Primary magic specialty(s): blue fire (specific)
 Bio
 =====
  bodyguard of [[Jem Wolfsbane]] and babysitter for Jem when she was younger.
+
+Name origin
+=====
+the first and last name are variation of the word canine
