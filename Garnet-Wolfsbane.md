@@ -35,6 +35,18 @@ Bio
 =====
 the current king of [[Eather]] and is the father to both Jem and brier. He is the one pushing for Jem to take the throne. Although he likes Jem, he likes Brier’s AI. and he does not know how it works to the point he made it a requirement in some areas (even if it is detrimental for any business)
 
+NAME ORIGIN
+=====
+Garnet - a form of rock that is typically dark red
+
+rocky - this is used to mean hard or unmoving
+
+wolfsbane - this is a two part name this mostly is from her father
+
+wolf - a member of the canine family that has yet to have any domestication of the species has been done yet
+
+bane - killer/irritation
+
 --------------
 
 Temporal Light side stories
