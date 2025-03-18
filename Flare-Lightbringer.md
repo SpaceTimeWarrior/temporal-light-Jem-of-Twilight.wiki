@@ -75,6 +75,18 @@ Internal (Storage) Magic Level: 800
 
 Primary magic specialty(s): Light, weaponry (although not a magic type)
 
+NAME ORIGIN
+=====
+Cumulo - a shorter version of a type of cloud called cumulus
+
+Flare - (in universe was his stage name) originally this character was called solar flare lightbringer - a orb/bullet of light made of a burning objects
+
+Lightbringer- this is a two part last name
+
+Light - self explanitory
+
+bringer - to bring or to give
+
 V2hpbGUgd2l0aCBoaXMgbWFnaWMgcG93ZXIgYmVpbmcgYmVsb3cgMSwgaGUgY2FuJ3QgbWFrZSBtYWdpYyBzcGVsbHMgaG93ZXZlciBoZSBjYW4gYWx0ZXIgb25lcyB0aGF0IGhhdmUgaGFzIGFscmVhZHkgYmVlbiBjYXN0IGJ1dCBub3QgZW5kZWQuCmhhcyBhIHN0cm9uZyBlbm91Z2ggaW50ZXJuYWwgbWFnaWMgbGV2ZWwgdGhhdCBpZiBtb3N0IG1pbmQgbWFnZXMgd2hlcmUgdG8gdHJ5IHRvIGludmFkZSBoaXMgbWluZCBoZSBtaWdodCBiZSBhYmxlIHRvIHRha2UgY29udHJvbCBvZiB0aGUgbWluZCBtYWdlIGFuZCBwb3RlbnRpYWxseSBmb3JjZSB0aGVtIHRvIHVzZSBtYWdpYy4odGhpcyBpcyBnZW5lcmFsbHkgd2h5IG1pbmQgbWFnZXMgYXJlIGNhcmVmdWwgYXJvdW5kIGh1bWFucyBiZWNhdXNlIG1vc3QgaGF2ZSBhdCBsZWFzdCBkb3VibGUgdGhlIGludGVybmFsIG1hZ2ljIHBvd2VyIFt0aGlzIGFsbG93cyBub24gbWFnaWNhbCBjb250cm9sIG9mIHRoZSBib2R5XSBidXQgc29tZXRpbWVzIDggdGltZXMgdGhlIGludGVybmFsIG1hZ2ljIHBvd2VyW3RoaXMgYWxsb3dzIGZ1bGwgY29udHJvbCBvZiB0aGUgYm9keSBhbmQgdGhlIHZpY3RpbSBjYW5ub3QgY3V0IG9mZiB0aGUgbGlua10p
 
 
