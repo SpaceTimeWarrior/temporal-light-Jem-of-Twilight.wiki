@@ -40,4 +40,8 @@ Internal (Storage) Magic Level: 120
 
 Primary magic specialty(s): darkness
 
+NAME ORIGIN
+=====
+Sire - typically a in-formal (but still polite) way of calling a male of higher status. this is usually reserved for high nobility or royalty
 
+resigned - they gave up or is retired from a job
