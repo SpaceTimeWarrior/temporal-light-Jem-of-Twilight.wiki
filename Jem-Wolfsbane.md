@@ -66,3 +66,15 @@ Secondary specialty:electric magic(a rarity)she has not been taught projectile m
 Bio
 =====
 A princess of Eather that is nearing age of succession. she is occasionally referred by [[pearlite wolfsbane]](her mother) as the twilight child even though this was before she had shown any signs of magic.
+
+NAME ORIGIN
+=====
+Jem - a variation of the word Gem which is short way of saying gemstone
+
+fracture - means to break an object but not completely cut the object
+
+wolfsbane - this is a two part name this mostly is from her father
+
+wolf - a member of the canine family that has yet to have any domestication of the species has been done yet
+
+bane - killer/irritation
