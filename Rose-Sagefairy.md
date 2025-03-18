@@ -33,3 +33,13 @@ Primary magic specialty(s): plant, fire
 Bio
 =====
 one of the best chefs on Luna
+
+NAME ORIGIN
+=====
+Rose - a form of red flower that also has thorns
+
+sagefairy - this is a two part last name
+
+sage is a type of herb (tying into her race and profession)
+
+fairy- a subset of fae ancestry that are or tend to be around natural creatures
