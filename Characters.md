@@ -42,5 +42,7 @@ welcome to the characters page.
 
 [[Blair Foxend]]
 
+[[family character generalizations]]
+
 
 go back to [[Home]] ![home image](https://github.com/SpaceTimeWarrior/temporal-light-Jem-of-Twilight/blob/main/Wiki%20images/gbc%20version/worlds.png)
