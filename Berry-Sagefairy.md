@@ -36,3 +36,13 @@ Primary magic specialty(s): plant, fire
 Bio
 =====
 the medic of Flare's gang he makes sure everyone is healthy. his wife rose is the chef of the group, and he works with her on occasion regardless of whether it is necessary.
+
+Name origin
+=====
+Berry-type of fruit that is usually small
+
+sagefairy- this is a two part last name 
+
+sage is a type of herb (tying into his race and profession)
+
+fairy- a subset of fae ancestry that are or tend to be around natural creatures
