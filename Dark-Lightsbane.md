@@ -41,3 +41,9 @@ Natural (external) Magic Level: 10
 Internal (Storage) Magic Level: 50
 
 Primary magic specialty(s): blood, he also specializes in potions.
+
+NAME ORIGIN
+=====
+Dark - A form of light tone that is closer to a black variation rather than a white variant of a color
+
+Lightsbane - means that is a killer or tormenter of light
