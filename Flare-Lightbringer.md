@@ -83,7 +83,7 @@ Flare - (in universe was his stage name) originally this character was called so
 
 Lightbringer- this is a two part last name
 
-Light - self explanitory
+Light - self explanatory
 
 bringer - to bring or to give
 
