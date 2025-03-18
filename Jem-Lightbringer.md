@@ -59,6 +59,25 @@ Internal (Storage) Magic Level: 64
 Primary magic specialty(s): glow (sometimes referred as twilight magic), fire, earth(ground)
 Secondary specialty: electric magic (a rarity since it is a combination of multiple magic elements)
 
+NAME ORIGIN
+=====
+Jem - a variation of the word Gem which is short way of saying gemstone
+
+fracture - means to break an object but not completely cut the object
+
+wolfsbane - this is a two part name this mostly is from her father
+
+wolf - a member of the canine family that has yet to have any domestication of the species has been done yet
+
+bane - killer/irritation
+
+Lightbringer- this is a two part last name
+
+Light - self explanatory
+
+bringer - to bring or to give
+
+
 corrupted Data and a DNA. sequence?
 dGhlIGZvbGxvd2luZyBzZWN0aW9uIHVzZXMgdGhpcyBmb3JtYXQKRz0wCkM9MQpBPTIKVD0zCmRlY29kaW5nIHN0ZXBzCnN0YXJ0IGluIGJhc2UgNCAKY29udmVydCB0byBoZXhhZGVjaW1hbApoZXhhZGVjaW1hbCB0byBhc2NpaQ==
 
