@@ -14,6 +14,8 @@ parents: [[Flare Lightbringer]],[[Jem Lightbringer]]
 
 allies: [[Pyre Deathripper]],[[Bright Signet]],[[Dark Lightsbane]]
 
+political affiliation: none
+
 ![GB version back](https://github.com/SpaceTimeWarrior/temporal-light-Jem-of-Twilight/blob/main/Wiki%20images/gb%20version/light%20up.PNG)
 ![GB version front](https://github.com/SpaceTimeWarrior/temporal-light-Jem-of-Twilight/blob/main/Wiki%20images/gb%20version/light%20down.PNG)
 ![GBC version back](https://github.com/SpaceTimeWarrior/temporal-light-Jem-of-Twilight/blob/main/Wiki%20images/gbc%20version/light%20up.PNG)
