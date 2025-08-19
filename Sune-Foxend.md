@@ -10,6 +10,8 @@ children: [[pearlite wolfsbane]](great grandchild)
 
 allies: [[Blair Foxend]]
 
+politcal affiliations(pre death): Us republican party, Eather republic government
+
 physical description
 ====
 race: [[kitsune]]
