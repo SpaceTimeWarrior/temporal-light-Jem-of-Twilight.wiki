@@ -10,6 +10,8 @@ Birthday: April 9th
 
 allies: [[Flare Lightbringer]],[[rose sagefairy]]
 
+political affiliation: Lunar knights
+
 
 physical description
 ====
