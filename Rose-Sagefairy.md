@@ -6,6 +6,8 @@ Age: 22
 
 allies: [[Flare Lightbringer]],[[Berry Sagefairy]]
 
+political affiliation: lunar knights
+
 physical description
 ====
 race: [[Forest Fairy]]-squirrel
