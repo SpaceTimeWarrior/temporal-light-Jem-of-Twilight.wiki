@@ -12,6 +12,8 @@ any name in parenthesis are chapter 2+
 
 allies: [[Flare Lightbringer]],([[Jem Lightbringer]]),[[Dark Lightsbane]],([[Pyre Deathripper]])
 
+political affiliation: [[flare Lightbringer]], lunar knights
+
 physical description
 ====
 race: [[Human]],[[zombie]]
