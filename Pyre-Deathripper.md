@@ -12,6 +12,8 @@ character names in parenthesis are post chapter 2.
 
 allies: ([[Flare Lightbringer]],[[Light Lightbringer]],[[Jem Lightbringer]]),[[Sire the resigned]],([[Dark Lightsbane]],[[Forge doublefire]]),[[Ember Burnfeather]]
 
+political affiliation (in order of preference from highest to lowest): solar council lawyer's guild, solar council legal system, solar council republican party (when not stated in law)
+
 physical description
 ====
 race: [[Vampire]]
