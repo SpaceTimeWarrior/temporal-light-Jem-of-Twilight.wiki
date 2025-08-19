@@ -21,6 +21,8 @@ allies: [[Ember Burnfeather]], [[Cay nigh]], [[Dark Lightsbane]], [[Flare Lightb
 
 sibling: [[Brier Wolfsbane]]
 
+political affiliation: [[flare lightbringer]], Eather government empire royal family, lunar royal government, solar council republican party
+
 ![GB version back](https://github.com/SpaceTimeWarrior/temporal-light-Jem-of-Twilight/blob/main/Wiki%20images/gb%20version/jem%20up.PNG)
 ![GB version front](https://github.com/SpaceTimeWarrior/temporal-light-Jem-of-Twilight/blob/main/Wiki%20images/gb%20version/jem%20down.PNG)
 ![GBC version back](https://github.com/SpaceTimeWarrior/temporal-light-Jem-of-Twilight/blob/main/Wiki%20images/gbc%20version/jem%20up.PNG)
