@@ -14,6 +14,10 @@ this demon's agreement is to protect the eldest foxend and their decedents until
 
 If he intentionally kills or severely injures a member in the agreement his life is forfeit and automatically goes to hell if he dies protecting, he is given an option to continue the agreement or go to heaven.
 
+political affiliation (now): Eather government empire royal family
+
+political affiliation (early): Early Eather government (was controlled by feryil)
+
 overworld sprite:![GB version](https://github.com/SpaceTimeWarrior/temporal-light-Jem-of-Twilight/blob/main/Wiki%20images/gb%20version/Dark%20overworld.PNG)
 ![GBC version](https://github.com/SpaceTimeWarrior/temporal-light-Jem-of-Twilight/blob/main/Wiki%20images/gbc%20version/dark%20overworld.PNG)
 
