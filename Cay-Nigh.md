@@ -10,6 +10,8 @@ children: none
 
 allies: [[Jem Wolfsbane]], [[Pyre Deathripper]], [[Dark Lightsbane]]
 
+political affiliation: Eather government empire royal family
+
 physical description
 ====
 race: [[kitsune]]
