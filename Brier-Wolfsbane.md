@@ -16,7 +16,7 @@ adversaries: ([[Flare Lightbringer]])
 
 neutral but important: [[Jem Wolfsbane]]
 
-public political affiliation: Eather government empire
+public political affiliation: Eather government empire, solar councile republican party (in name only)
 
 actual forced political affiliation: Feryil
 
