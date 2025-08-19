@@ -11,9 +11,11 @@ Birthday: September 24th
 children: [[Flare Lightbringer]]
 
 characters in parenthesis are post chapter 2
-allies: ([[jem lightbringer]])
+allies: ([[jem lightbringer]]-chapter 3)
 
 adversaries: [[Cedric Burnfeather]]
+
+political affiliation: Earth Government, solar council democratic party, [[flare lightbringer]]
 
 physical description
 ====
