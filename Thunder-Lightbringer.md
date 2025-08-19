@@ -10,6 +10,8 @@ allies: ([[jem lightbringer]])
 
 adversaries: [[Cedric Burnfeather]]
 
+political affiliation: earth government, solar council republican party, funding the lunar knights (secretly)
+
 physical description
 ====
 race: [[Human]]
