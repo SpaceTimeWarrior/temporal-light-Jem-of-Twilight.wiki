@@ -12,6 +12,8 @@ characters in parenthesis are from post chapter 2.
 
 allies: [[Flare Lightbringer]],([[Pyre Deathripper]],[[Dark Lightsbane]],[[jem lightbringer]]),[[Berry Sagefairy]]
 
+political affiliation: lunar knights
+
 physical description
 ====
 race: [[Fire elemental]]
