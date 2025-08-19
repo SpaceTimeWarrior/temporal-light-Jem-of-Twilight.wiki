@@ -10,6 +10,8 @@ children: [[Jem Wolfsbane]] (lightbringer), [[Brier wolfsbane]]
 
 allies: [[Jem Wolfsbane]]  (lightbringer),[[Cay nigh]], ([[Light Lightbringer]]), [[Ember Burnfeather]], ([[Flare Lightbringer]]),[[Garnet Wolfsbane]]
 
+political affiliation: Eather government empire royal family, solar council republican party, head of the solar council science board(still can be overridden by the high members of the solar council
+
 ![GB version back](https://github.com/SpaceTimeWarrior/temporal-light-Jem-of-Twilight/blob/main/Wiki%20images/gb%20version/pearlite%20up.PNG)
 ![GB version front](https://github.com/SpaceTimeWarrior/temporal-light-Jem-of-Twilight/blob/main/Wiki%20images/gb%20version/pearlite%20down.PNG)
 ![GBC version back](https://github.com/SpaceTimeWarrior/temporal-light-Jem-of-Twilight/blob/main/Wiki%20images/gbc%20version/pearlite%20up.PNG)
