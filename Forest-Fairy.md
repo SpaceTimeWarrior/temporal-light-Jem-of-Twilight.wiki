@@ -73,4 +73,4 @@ it generally is toxic to humans in that form
 
 strange exceptions include elements 87-118 of the periodic table (as in they are immune to the radioactive decay of these atoms but not other radioactive materials), and lead. 
 
-stainless steel is the only iron alloy exception to the list but it has to be pure stainless steel it can't be alloyed with anything els
+stainless steel is the only iron alloy exception to the list but it has to be pure stainless steel it can't be alloyed with anything else
