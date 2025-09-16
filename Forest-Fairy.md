@@ -65,11 +65,12 @@ organic generally means if it can be found in nature and be safe. or can be pick
 
 things that are not organic means
 it is not normally found in nature and/or is not made of safe natural materials
-you don't normally mine it+
+you don't normally mine it.-+-
+
 it generally is toxic to humans in that form
 
-+ Means there are exceptions which include gold, silver, most gemstones, glass, rare earth metals and alkaline(if safe for humans), aluminum, silicon
+-+- Means there are exceptions which include gold, silver, most gemstones, glass, rare earth metals and alkaline(if safe for humans), aluminum, silicon
 
 strange exceptions include elements 87-118 of the periodic table (as in they are immune to the radioactive decay of these atoms but not other radioactive materials), and lead. 
 
-stainless steel is the only iron alloy exception to the list but it has to be pure stainless steel it can't be alloyed with anything else
+stainless steel is the only iron alloy exception to the list but it has to be pure stainless steel it can't be alloyed with anything els
