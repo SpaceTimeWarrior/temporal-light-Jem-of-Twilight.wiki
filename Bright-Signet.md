@@ -37,7 +37,7 @@ eye color: brown
 
 height: 5'2" 
 
-weight: 350 lbs.
+weight: 250 lbs.
 
 Magic
 =====
