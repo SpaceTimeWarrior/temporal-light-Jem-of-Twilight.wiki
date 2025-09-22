@@ -6,7 +6,7 @@ Real name: Bright Signet
 
 Alias: sunlight soldier
 
-Age: 15
+Age: 25
 
 Birthday: March 10th
 
